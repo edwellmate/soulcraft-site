@@ -143,9 +143,13 @@ Button: Message me on Instagram (ig.me/m/eduardo.mexaus, opens a DM). No email h
 
 Eyebrow: Path Collective
 
-H2: I built Path Collective.
+H2: I co-founded Path Collective. (Ed, 2026-12-11; replaces "I built Path Collective.")
 
 P: A community platform where people discover and book trusted holistic wellness: events, retreats and facilitators, and the dance, movement, sober parties, art and music that bring people together. Facilitators are found for the depth of their work rather than the size of their following.
+
+P: It began in 2025 as Wellmate, which I started on my own and built myself. In 2026 it became Path Collective, and I joined as co-founder and Chief Product Officer. (Ed, 2026-12-11)
+
+P: What started three years ago as a dream became an obsession, and today it's a reality. Thank you to everyone who's been part of this from day one... your contribution means the world to me. (Ed, 2026-12-11)
 
 Badge: Soft launch running
 Phase line (Ed, 2026-12-10: no waitlist, invite people into the soft launch, not only members): The soft launch is running now, and we're inviting heart-led facilitators and members to join it. It's not only for members: facilitators, hosts and organisers are part of it from day one.
@@ -164,7 +168,7 @@ P: AI tools worth trying, problems facilitators bring me, and what I'm building.
 
 Card: portrait · **@eduardo.mexaus** · Eduardo Rivas, Melbourne · button **Follow** (instagram.com/eduardo.mexaus)
 
-Under the card: Also on · TikTok (tiktok.com/@eduardo.mexaus) · Path Collective (path.click/eduardo, Ed's Path profile). No Facebook (Ed). No personal YouTube until it has videos (Shorts planned from January 2027). LinkedIn (linkedin.com/in/rivased): "Eduardo Rivas on LinkedIn", line "Connect for work: consulting, Path Collective and the podcast." (Ed, 2026-12-11). The also-on links show as link-preview cards (photo, title, one line, domain). Path card line, from Ed's own Path bio: "The tech guy for conscious businesses, and host of Behind the Practice."
+Under the card: Also on · Path Collective only (path.click/eduardo, Ed's Path profile), one centred link-preview card (photo, title, one line, domain). TikTok and LinkedIn cards removed from this section (Ed, 2026-12-11); they stay in the footer. No Facebook (Ed). No personal YouTube until it has videos (Shorts planned from January 2027). Path card line, from Ed's own Path bio: "The tech guy for conscious businesses, and host of Behind the Practice."
 
 ## Welcome page (`welcome.html`, shown after signing up)
 
