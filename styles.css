@@ -246,6 +246,20 @@ a:hover{color:var(--accent-hover)}
 .join .section-head{margin-bottom:1.75rem}
 .join .field{max-width:30rem;margin-inline:auto;text-align:left}
 
+/* ---------- follow on Instagram ---------- */
+.follow{max-width:40rem;margin-inline:auto;text-align:center}
+.follow .section-head{margin-bottom:1.75rem}
+.follow__card{display:flex;align-items:center;gap:1rem;max-width:26rem;margin-inline:auto;padding:1rem 1rem 1rem 1.1rem;border-radius:var(--r-md);background:var(--tile);color:var(--ink);text-decoration:none;text-align:left;transition:transform .25s var(--spring)}
+.follow__card:hover{transform:scale(1.015);color:var(--ink)}
+.follow__avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 25%;background:var(--photo);flex:none}
+.follow__who{display:flex;flex-direction:column;flex:1;min-width:0;line-height:1.3}
+.follow__who span{font-size:.875rem;color:var(--muted)}
+.follow__btn{flex:none;gap:.4rem}
+.follow__also{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem;margin:1.1rem 0 0;font-size:.9375rem;color:var(--muted)}
+.follow__btn .ico{width:16px;height:16px}
+@media (max-width:420px){.follow__card{gap:.7rem;padding:.85rem}.follow__avatar{width:46px;height:46px}.follow__who strong{font-size:.95rem}.follow__btn{padding:.4rem .75rem}}
+@media (prefers-reduced-motion:reduce){.follow__card{transition:none}}
+
 /* ---------- thanks, welcome, privacy ---------- */
 .steps{list-style:none;padding:0;margin:0}
 .step h3{margin-bottom:.4rem}

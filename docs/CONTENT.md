@@ -136,7 +136,7 @@ If you hold space and care about co-creation, there's a seat here for you.
 - You've got stories worth telling: of challenge, of inspiration, of what the work has taught you.
 - You want to be heard for the depth of the practice, not your posting schedule.
 - You're up for an honest, unhurried conversation. No script, no selling.
-Button: Be a guest (mailto, subject "Behind The Practice") · link: or message me on Instagram
+Button: Message me on Instagram (ig.me/m/eduardo.mexaus, opens a DM). No email here, to keep spam down (Ed, 2026-12-11); guests reach Ed on his own account, not @wellmate.me.
 (Dropped 2026-12-10: "You do work that's hard to compress into a clip".)
 
 ## Path Collective (`#path`)
@@ -152,17 +152,19 @@ Phase line (Ed, 2026-12-10: no waitlist, invite people into the soft launch, not
 
 Button: Join the soft launch (pathcollective.com)
 
-## Stay in touch (`#join`)
+## Follow along (`#follow`, replaced the email signup `#join`, Ed 2026-12-11)
 
-Eyebrow: Stay close to the work
+Why: no signups yet and no regular email to send; the audience is built on Instagram first. Email comes back later as a specific free guide once posting has a rhythm. Sender, the podcast list and the welcome email stay as they are; `welcome.html` stays reachable.
 
-H2: One email now and then
+Eyebrow: Follow along
 
-P: New episodes, the occasional quick win worth sharing, and what's new across Soulcraft and Path Collective. No noise.
+H2: The rest happens on Instagram.
 
-Input placeholder: you@example.com · Button: Join
-Note under form: Unsubscribe anytime.
-On success the page goes to `welcome.html` (the thank-you page below); Sender sends the welcome email. Messages: already "You're already on the list." · error "That didn't go through, email me instead at eduardo@soulcraft.me."
+P: AI tools worth trying, problems facilitators bring me, and what I'm building. Short videos, no jargon. (draft, Ed to confirm)
+
+Card: portrait · **@eduardo.mexaus** · Eduardo Rivas, Melbourne · button **Follow** (instagram.com/eduardo.mexaus)
+
+Under the card: Also on · TikTok (tiktok.com/@eduardo.mexaus) · Path Collective (path.click/eduardo, Ed's Path profile). No Facebook (Ed). No personal YouTube until it has videos (Shorts planned from January 2027).
 
 ## Welcome page (`welcome.html`, shown after signing up)
 
