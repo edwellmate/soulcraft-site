@@ -12,43 +12,57 @@ Contact email for v1: `eduardo@soulcraft.me` · Instagram: `https://www.instagra
 
 About · Consulting · Podcast · Path Collective (no button in the header)
 
-## Hero (`#top`)
+## Opening section: About first (`#top`, also `#about`; design pass #50, Ed 2026-12-10)
 
-Eyebrow: Soulcraft · Tech and AI for conscious businesses
+Ed's call: the page opens with who he is and his three hats, then each hat has its own section. The consulting promise moves to the consulting section's H2.
 
-H1 (#38, Ed 2026-12-10): **Less admin, more time holding the room.**
+Eyebrow: Soulcraft · Eduardo Rivas, Melbourne
 
-Sub: I'm the tech guy for conscious businesses. I use software and AI to take care of the admin, things like enquiries, bookings, follow-ups and social posting, so holistic centres, studios and event hosts get their time back to focus on what they love.
+H1: **I'm Eduardo. I build for the people who hold the room.**
 
-Primary CTA (button, scrolls to #quick-win): Book a free 30-minute chat ↓
-Secondary (a second pill, rose with ink text, beside the first): Listen to Behind The Practice ↓ (→ #podcast)
+P1 (larger): I grew up in Mexico City and have built my life in Australia for almost a decade, somewhere between technology, conscious community and *the dance floor*. My days go into building tools for wellness businesses. My evenings go into the rooms they hold.
+
+P2: You might know me from the interviews: I sit down with facilitators, studio owners and event hosts to hear how they really work. Behind the camera, I'm a builder: I built the Path Collective platform, the pipeline that edits my podcast, and the AI system I run my own business on.
+
+Portrait right (laptop), small above the text (phone).
+
+Three hats, three columns under the text (the old About list, same words), each card a link to its section. All three cards light; Soulcraft gets a thin teal top edge (Ed found the full green card too heavy, 2026-12-10):
+1. **Soulcraft**, *founder*. Where I put 15 years in tech, consulting and product at the service of this world. → What I help with ↓ (#services)
+2. **Behind The Practice**, *host*. The podcast where facilitators are heard for the depth of their work. → Listen ↓ (#podcast)
+3. **Path Collective**, *co-founder*. A community platform for dance, movement, sober parties, art and music. The soft launch is running. → About Path Collective ↓ (#path)
+
+Closing line: Different hats, different channels, different tools. *One purpose: to serve.* + Instagram pill @eduardo.mexaus
+
+Retired 2026-12-10: the H1 "Less admin, more time holding the room." (now the consulting H2), the hero buttons, and the separate About section.
 
 House rule: never use the em dash character anywhere on the site.
 
 
 ## Free chat (`#quick-win`, anchor kept so old links and the welcome email still land here)
 
-Eyebrow: Start here
+Layout (design pass #50): two balanced columns. Left is the pitch (eyebrow, H2, short intro, the three things you leave with, the "rather just talk" line); right is the form in its own card. Stacks on mobile, pitch first.
 
-H2: Start with a free 30-minute chat
+Eyebrow: Free · 30 minutes · online or in Melbourne
 
-Meta line: **Free** · 30 minutes · online or in Melbourne
+H2: Tell me what's eating your week.
 
-Intro: Tell me a little about your business first, so the half hour goes on your real problems: the enquiries, the bookings, the follow-ups, *the spreadsheet you're slightly embarrassed about*. If I can help, I'll send you a time. If I can't, I'll say so and point you somewhere better.
+Intro (trimmed 2026-12-10, Ed: "way less information"): A few questions first, so our half hour goes on your real problems. If I can help, I'll send you a time. If I can't, I'll point you somewhere better.
 
-You leave the chat with (list):
-- The one or two changes that would give you the most hours back.
-- What each would cost, as a fixed price, so there are no surprises.
-- An honest answer about whether you need me at all.
+You leave the chat with (numbered list in the left column, under the intro; Ed 2026-12-10):
+1. **Your biggest wins.** The one or two changes that would give you the most hours back.
+2. **A fixed price.** What each would cost, before anything starts. No surprises.
+3. **An honest answer.** Whether you need me at all. *Sometimes you don't.*
 
-Form (left column), label then field:
-- Your name
+Under the list, small: Rather just talk? Email eduardo@soulcraft.me or message me on Instagram. · @eduardo.mexaus
+
+Form (right column, own card; two fields per row when the card is wide enough), label then field. Required unless marked (Ed, 2026-12-10: mobile and website or Instagram are musts, one full-name field):
+- Full name
 - Email
-- Phone (optional; Ed, 2026-12-10)
+- Mobile
 - Business name
 - Website or Instagram
 - What kind of business is it? (select: A studio or centre · Retreats · Events or festivals · A clinic · A solo practice · Something else)
-- What eats most of your week? (textarea)
+- What eats most of your week? (textarea; placeholder "For example: answering the same questions on Instagram, email and WhatsApp", audit 2026-12-10)
 - Which tools do you pay for each month? (one line; hint: "Booking system, email, website, anything else")
 - If you had five more hours a week, where would they go? (textarea, optional)
 - Button: Request a chat
@@ -56,14 +70,7 @@ Form (left column), label then field:
 
 Messages: success "Thank you. I'll read this properly and reply within one working day with a time." · error "That didn't go through, email me instead at eduardo@soulcraft.me."
 
-Side column (right): **How it works after the chat.** If we go ahead, you get a fixed price before anything starts: half up front, and the second half only once it's working. Most fixes pay for themselves within three months.
-
-Card footer, full width (unchanged): "Not sure yet? Email eduardo@soulcraft.me or message me on Instagram. A message costs nothing." · @eduardo.mexaus
-
-What happens next (three steps under the card):
-1. **Chat**, Thirty minutes, free. We talk about how things really run.
-2. **Quick win**, One fix that gives you hours back this month, at a fixed price.
-3. **Grow when you're ready**, If and when you want more, we build it in small steps, *on what you already own*.
+Retired 2026-12-10: the bullet list version, the "If we go ahead" payment-terms line (Ed explains it in the chat), and the "What happens next" steps.
 
 ## Reviews (`#reviews`, built now, **hidden** until there are three Google reviews)
 
@@ -73,46 +80,36 @@ Three quotes, copied word for word from Google, attributed with the name as Goog
 Link: Read all reviews on Google → (the Business Profile, never the write-a-review link)
 The write-a-review link is never on the page: it goes privately to every client at handover (Google does not allow asking only the happy ones).
 
-Card footer, full width under both columns (Ed, 2026-10-05): "Not sure yet? Email eduardo@soulcraft.me or message me on Instagram. A message costs nothing." · @eduardo.mexaus
-
-## About (`#about`)
-
-Eyebrow: About
-
-H2: I'm Eduardo. I build for the people who hold the room.
-
-P1: I grew up in Mexico City and have built my life in Australia for almost a decade, somewhere between technology, conscious community and the dance floor. My days go into building tools for wellness businesses. My evenings go into the rooms they hold.
-
-P2 (new in v2): You might know me from the interviews: I sit down with facilitators, studio owners and event hosts to hear how they really work. Behind the camera, I'm a builder: I built the Path Collective platform, the pipeline that edits my podcast, and the AI system I run my own business on.
-
-The three hats (each a small card with a link):
-- **Soulcraft**, founder. Where I put 15 years in tech, consulting and product at the service of this world.
-- **Behind The Practice**, host. The podcast where facilitators are heard for the depth of their work. → Listen (`#podcast`)
-- **Path Collective**, co-founder. A platform to find and book trusted wellness events and facilitators. Soft launching now. → pathcollective.com
-
-Closing line: Different hats, different channels, different tools. *One purpose: to serve.* + Instagram pill @eduardo.mexaus
-
 ## Consulting services (`#services`)
 
-Eyebrow: Consulting services
-H2: What I can help with
-Intro: Plain-language help with the admin behind your business. Fixed prices, no jargon, nothing you don't need.
+Eyebrow: Tech solutions
+H2 (#38, moved from the hero 2026-12-10): **Less admin, more time holding the room.**
+Intro: I use software and AI to take care of the admin behind holistic centres, studios and event hosts: enquiries, bookings, follow-ups and social posting. Fixed prices, no jargon, nothing you don't need.
 
-**Enquiries that don't go cold** (catalogue B1, B2)
-Questions arriving on Instagram, email, the website and WhatsApp, all landing in one place with a quick reply and a next step. For the questions you answer ten times a day (prices, what to bring, parking), an AI assistant that answers from information you've approved and hands anything unusual to you.
+Card shape (design pass #50): the client's problem in their words first (italic quote), then the service name (kept for search), one short fix, then the gain line.
 
-**Fewer no-shows, more people coming back** (Q2, B4)
-Reminders, a card on file and your cancellation policy switched on in the booking tool you already have. Then a thank-you, a review request and a next-step offer after someone's first visit, sent for you.
+1. Quote: "Enquiries come in on Instagram, email and WhatsApp, and some go cold." (catalogue B1, B2)
+   **Enquiries that don't go cold**
+   Everything lands in one inbox with a quick reply and a next step. An AI assistant answers the everyday questions (prices, parking, what to bring) from what you've approved, and passes anything unusual to you.
+   Gain: About 2 to 4 hours back a week
+2. Quote: "People book, then don't show up, or never come back." (Q2, B4)
+   **Fewer no-shows, more return visits**
+   Reminders, a card on file and your cancellation policy, switched on in the booking tool you already have. Then a thank-you and a next step after someone's first visit, sent for you.
+   Gain: Fewer empty spots
+3. Quote: "Every meeting ends with an hour of notes, quotes and emails." (Q3, Q1)
+   **Less time on the paperwork**
+   Notes, quotes and follow-ups that draft themselves. Plus a look at what you pay for each month: what to cancel, and what you already own but don't use.
+   Gain: About 2 to 3 hours back a week
+4. Quote: "Something broke, and you don't know who to call."
+   **Someone to call**
+   Message me and it gets done. A few hours a month, no tickets, no tech-speak. We agree the details once we've met.
+   Gain: One person who knows your setup
 
-**Less time on the paperwork** (Q3, Q1)
-Notes, quotes and follow-up emails that write themselves after a meeting. And a look at what you pay for each month: what to cancel, and what you already own but don't use.
-
-**Someone to call**
-When something breaks, or you want a small change, you message me and it gets done. A few hours a month, no tickets, no tech-speak. We agree the details once we've met.
+After the four cards: button **Book a free chat ↓** (rose, to #quick-win).
 
 Tools line (#36, small and muted, under the cards) (confirmed by Ed 2026-12-10): I work with what you already have: Squarespace, Wix, WordPress, Stripe, Xero, Google Workspace, Microsoft 365, Canva, Notion, Zapier, Make, Mailchimp, Sender, Claude and ChatGPT.
 
-Data line (one sentence under the tools line): Your accounts stay in your name, client health details never go into AI, and you approve anything before it goes live.
+Data line (under the tools line, full size with a lock icon so it reads as a promise, audit 2026-12-10): Your accounts stay in your name, client health details never go into AI, and you approve anything before it goes live.
 
 (The catalogue IDs in brackets are for us, not the page. Bookings, ticketing and listings for events stay with Path Collective and are never offered here.)
 
@@ -128,28 +125,28 @@ Intro: Conversations with the facilitators and community builders who quietly se
 
 Pull quote: You don't need followers or likes. *You need a stage, and the one person who needed to hear it.*
 
-(Embeds: Spotify show · Apple Podcasts · YouTube playlist, attributes copied exactly from `docs/_wellmate-episodes-section.html`.)
+Layout (design pass #50, 2026-12-10): two columns. Left: one YouTube player, then "Also on" chips (Spotify · Apple Podcasts · YouTube). Right: the pull quote, then the guest card. Replaces three side-by-side embeds of uneven heights.
 
-Be a guest, H3: Come on the show
+Be a guest card, H3: Come on the show
 If you hold space and care about co-creation, there's a seat here for you.
-- You've got stories worth telling, of challenge, of inspiration, of what the work has taught you.
-- You do work that's hard to compress into a clip, and you'd rather talk about it properly.
+- You've got stories worth telling: of challenge, of inspiration, of what the work has taught you.
 - You want to be heard for the depth of the practice, not your posting schedule.
-- You're up for an honest, unhurried conversation, no script, no selling.
-Reach out at [eduardo@soulcraft.me] or [send me a message on Instagram].
+- You're up for an honest, unhurried conversation. No script, no selling.
+Button: Be a guest (mailto, subject "Behind The Practice") · link: or message me on Instagram
+(Dropped 2026-12-10: "You do work that's hard to compress into a clip".)
 
 ## Path Collective (`#path`)
 
-Eyebrow: Also from this village
+Eyebrow: Path Collective
 
-H2: Path Collective
+H2: I co-founded Path Collective.
 
-Badge: Soft launch running, invite only
-Phase line: The soft launch is already running with our first founding facilitators and ambassadors. Access is by invitation only for now; the waitlist is how you get one. Public launch in Australia early 2027.
+P: A community platform where people discover and book trusted holistic wellness: events, retreats and facilitators, and the dance, movement, sober parties, art and music that bring people together. Facilitators are found for the depth of their work rather than the size of their following.
 
-P: Soulcraft is where I help you with your tools. Path Collective is where people find you: a curated platform to discover and book trusted wellness events, retreats and facilitators. Our first founding facilitators and ambassadors are joining now for the soft launch; public launch in Australia early 2027.
+Badge: Soft launch running
+Phase line (Ed, 2026-12-10: no waitlist, invite people into the soft launch, not only members): The soft launch is running now, and we're inviting heart-led facilitators and members to join it. It's not only for members: facilitators, hosts and organisers are part of it from day one.
 
-Link: Join the waitlist →
+Link: Join the soft launch → (pathcollective.com)
 
 ## Stay in touch (`#join`)
 
@@ -188,7 +185,7 @@ Footer: "You are getting this because you signed up at soulcraft.me. Unsubscribe
 
 Column Consulting · Soulcraft: Book a free chat · Consulting
 Column Podcast: Spotify · Apple Podcasts · YouTube
-Column Elsewhere: Path Collective (pathcollective.com) · Instagram
+Column Path Collective: logo · "A community platform for heart-led events. Soft launch running." (replaced "The holistic wellness directory for Australia", audit 2026-12-10) · pathcollective.com · @pathcollective.official
 Column Contact: eduardo@soulcraft.me · Melbourne, Australia
 
 Legal: © 2026 Eduardo Rivas · soulcraft.me · Privacy (→ privacy.html, v2, #37)

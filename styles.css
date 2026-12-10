@@ -169,14 +169,14 @@ a:hover{color:var(--ink)}
 /* ---------- hero ---------- */
 html{scroll-padding-top:72px}
 .hero{padding-block:clamp(3.5rem,9vw,7rem)}
-.hero__grid{display:grid;gap:2rem;align-items:center}
-.hero__text{max-width:38rem}
-.hero__sub{font-size:clamp(1.125rem,1.6vw,1.25rem);color:var(--stone);max-width:34rem;margin:1.25rem 0 2rem}
-.hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem}
-.hero__art{display:none}
+.hero__grid{display:grid;gap:2.5rem;align-items:center}
+.hero__text{max-width:40rem}
+.hero__more{color:var(--stone);max-width:36rem;margin:0}
+.hero__media{order:-1;max-width:200px;width:100%}
+.hero__sub{font-size:clamp(1.125rem,1.6vw,1.25rem);color:var(--ink);max-width:36rem;margin:1.25rem 0 1rem}
 @media (min-width:860px){
   .hero__grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-  .hero__art{display:block;justify-self:end;width:min(100%,420px);aspect-ratio:1}
+  .hero__media{order:0;justify-self:end;margin:0;max-width:380px}
   .arcs{width:100%;height:100%;transform-origin:50% 50%;animation:breathe 10s ease-in-out infinite}
 }
 @keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
@@ -287,7 +287,8 @@ html{scroll-padding-top:72px}
 
 /* ---------- path collective ---------- */
 .path{display:grid;gap:2rem;align-items:center}
-.path__logo{max-width:240px}
+.path__logo{max-width:360px;width:100%}
+.path__logo img{width:100%;height:auto}
 .path__text p{max-width:36rem}
 @media (min-width:860px){.path{grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:3.5rem}.path__logo{justify-self:center}}
 
@@ -325,8 +326,9 @@ html{scroll-padding-top:72px}
 @media (min-width:860px){.footer__grid{grid-template-columns:1fr 1.05fr 1.25fr 1.15fr;gap:2rem 2.5rem}}
 
 /* ---------- v2: free chat form, services foot, reviews (Ed, 2026-12-10) ---------- */
-.chat-form{display:grid;gap:1rem;margin-top:1.5rem}
-@media (min-width:620px){.chat-form{grid-template-columns:1fr 1fr}.chat-form__row--full{grid-column:1 / -1}}
+.chat-form{display:grid;gap:1rem}
+.chat__card{container-type:inline-size}
+@container (min-width:460px){.chat-form{grid-template-columns:1fr 1fr}.chat-form__row--full{grid-column:1 / -1}}
 .chat-form__row{display:flex;flex-direction:column;gap:.35rem}
 .chat-form label{font-weight:500;font-size:.95rem}
 .chat-form input,.chat-form select,.chat-form textarea{
@@ -349,3 +351,61 @@ html{scroll-padding-top:72px}
 .prose{max-width:42rem}
 .prose h2{font-size:1.35rem;margin:2rem 0 .5rem}
 .chat-form[hidden]{display:none}
+
+/* ---------- v2.1 design pass (Ed, 2026-12-10) ---------- */
+.chat{display:grid;gap:2rem;align-items:start}
+@media (min-width:960px){.chat{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:3.5rem}.chat__pitch{position:sticky;top:96px}}
+.chat__pitch h2{margin:.25rem 0 1rem}
+.chat__intro{font-size:1.125rem;max-width:34rem}
+.chat__list{list-style:none;padding:0;margin:0 0 1.25rem;display:grid;gap:.6rem}
+.chat__list li{position:relative;padding-left:1.9rem}
+.chat__list li::before{content:"";position:absolute;left:0;top:.3em;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--euc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23FBF8F3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/80% no-repeat}
+.chat__how{padding:1rem 1.25rem;border-left:3px solid var(--rose);background:var(--white);border-radius:0 10px 10px 0;margin:0 0 1.5rem}
+.chat__alt{padding-top:1.25rem;border-top:1px solid var(--hair)}
+.chat__alt p{margin:0 0 .5rem}
+.chat__card{padding:clamp(1.25rem,3vw,2rem)}
+.service{gap:.6rem}
+.service__pain{font-family:var(--display);font-style:italic;font-variation-settings:"opsz" 72;font-size:1.2rem;line-height:1.35;color:var(--euc-deep)!important}
+.service h3{font-size:1.05rem}
+.service__gain{margin-top:auto!important;padding-top:.5rem;font-size:.85rem;font-weight:600;letter-spacing:.04em;color:var(--euc-deep)!important}
+.service__gain::before{content:"→ "}
+
+/* ---------- hero doors (#50) ---------- */
+.doors{display:grid;gap:1rem;margin:clamp(2.5rem,5vw,4rem) 0 2rem}
+.hero .about__close{justify-content:center}
+@media (min-width:760px){.doors{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.door{display:flex;flex-direction:column;gap:.35rem;padding:1.5rem;border-radius:var(--radius);background:var(--white);border:1px solid var(--hair);color:var(--ink);text-decoration:none;transition:transform var(--ease),box-shadow var(--ease)}
+.door:hover,.door:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(39,49,47,.10);color:var(--ink)}
+.door__title{font-family:var(--display);font-size:1.5rem;line-height:1.2}
+.door__text{color:var(--stone);flex:1}
+.door__go{margin-top:.75rem;font-weight:700;color:var(--euc-deep)}
+.door--main{border-top:4px solid var(--euc-deep)}
+.door__role{font-family:var(--display);font-style:italic;color:var(--euc-deep);font-size:1.05rem;margin-top:-.35rem;margin-bottom:.35rem}
+.services__cta{margin:2rem 0 0}
+.section--night .btn--rose,.section--night .btn--rose:hover{color:var(--ink)}
+.door{border-top:4px solid transparent}
+.door.door--main{border-top-color:var(--euc-deep)}
+.leave{list-style:none;counter-reset:leave;padding:0;margin:0 0 1.5rem;display:grid;gap:.9rem}
+.leave li{counter-increment:leave;position:relative;padding-left:2.6rem}
+.leave li::before{content:counter(leave);position:absolute;left:0;top:-.2rem;font-family:var(--display);font-size:1.75rem;line-height:1;color:var(--euc-deep)}
+.leave strong{display:block;font-weight:600}
+/* ---------- podcast, one player + guest card (#50) ---------- */
+.pod{display:grid;gap:2rem;align-items:start}
+@media (min-width:900px){.pod{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:3rem}}
+.pod__listen{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:1rem 0 0;font-size:.95rem;color:var(--stone)}
+.chip{display:inline-flex;align-items:center;min-height:36px;padding:.3rem .9rem;border:1px solid var(--hair);border-radius:999px;background:var(--white);color:var(--ink);text-decoration:none;font-weight:500}
+.chip:hover{border-color:var(--euc-deep);color:var(--euc-deep)}
+.pod__side .quote{margin-bottom:1.5rem}
+.guest.card{margin:0;max-width:none}
+.guest__go{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:1rem 0 0}
+/* ---------- audit fixes (#50, 2026-12-10) ---------- */
+.services__trust{display:flex;gap:.6rem;align-items:flex-start;margin:.9rem 0 0;color:var(--on-dark);font-size:1rem;max-width:44rem}
+.services__trust .ico{flex:0 0 20px;width:20px;height:20px;margin-top:.2rem;color:var(--rose)}
+.player .yt{background:var(--pebble)}
+.chat-form textarea::placeholder{color:var(--stone)}
+@container (max-width:459px){.chat-form .btn{width:100%}}
+@media (max-width:759px){
+  .door{padding:1.15rem 1.25rem}
+  .door__go{margin-top:.4rem}
+  .path__logo{max-width:220px}
+}
