@@ -18,7 +18,7 @@ Ed's call: the page opens with who he is and his three hats, then each hat has i
 
 Line above the H1: Eduardo Rivas, Melbourne
 
-Under the H1 (Calm redesign, #57): button **Book a free chat** (#quick-win) and text link **What I help with** (#services). Then the two story paragraphs sit beside the portrait in one panel.
+Under the H1 (Calm redesign, #57): the two story paragraphs beside the portrait in one panel. No buttons in the hero (Ed, 2026-12-10): the opening is a hub for all three hats, and the nav button carries the chat.
 
 H1: **I'm Eduardo. I build for the people who hold the room.**
 
@@ -35,7 +35,7 @@ Three hats, three columns under the text (the old About list, same words), each 
 
 Closing line: Different hats, different channels, different tools. *One purpose: to serve.* + Instagram pill @eduardo.mexaus
 
-Retired 2026-12-10: the H1 "Less admin, more time holding the room." (now the consulting H2) and the separate About section. The hero buttons came back with the Calm redesign (#57).
+Retired 2026-12-10: the H1 "Less admin, more time holding the room." (now the consulting H2) and the separate About section. The hero buttons stay out; the nav button is the one call to action at the top (#57).
 
 Calm redesign (#57, Ed 2026-12-10): no arrows (→ ↓) after link or button text, and no middle dots in visible labels; both read as generated-site tells.
 
@@ -143,7 +143,7 @@ Button: Be a guest (mailto, subject "Behind The Practice") · link: or message m
 
 Eyebrow: Path Collective
 
-H2: I co-founded Path Collective.
+H2: I built Path Collective.
 
 P: A community platform where people discover and book trusted holistic wellness: events, retreats and facilitators, and the dance, movement, sober parties, art and music that bring people together. Facilitators are found for the depth of their work rather than the size of their following.
 
