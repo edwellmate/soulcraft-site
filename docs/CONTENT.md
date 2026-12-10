@@ -12,18 +12,28 @@ Contact email for v1: `eduardo@soulcraft.me` · Instagram: `https://www.instagra
 
 About · Consulting · Podcast · Path Collective (no button in the header)
 
-## Hero (`#top`)
+## Opening section: About first (`#top`, also `#about`; design pass #50, Ed 2026-12-10)
 
-Eyebrow: Soulcraft · Tech and AI for conscious businesses
+Ed's call: the page opens with who he is and his three hats, then each hat has its own section. The consulting promise moves to the consulting section's H2.
 
-H1 (#38, Ed 2026-12-10): **Less admin, more time holding the room.**
+Eyebrow: Soulcraft · Eduardo Rivas, Melbourne
 
-Sub: I'm the tech guy for conscious businesses. I use software and AI to take care of the admin, things like enquiries, bookings, follow-ups and social posting, so holistic centres, studios and event hosts get their time back to focus on what they love.
+H1: **I'm Eduardo. I build for the people who hold the room.**
 
-Buttons (design pass #50, Ed 2026-12-10), one primary and two quieter:
-- Primary (scrolls to #quick-win): Book a free chat ↓
-- Rose pill: Listen to Behind The Practice ↓ (→ #podcast)
-- Outline pill: Tell me about your community platform ↓ (→ #path)
+P1 (larger): I grew up in Mexico City and have built my life in Australia for almost a decade, somewhere between technology, conscious community and *the dance floor*. My days go into building tools for wellness businesses. My evenings go into the rooms they hold.
+
+P2: You might know me from the interviews: I sit down with facilitators, studio owners and event hosts to hear how they really work. Behind the camera, I'm a builder: I built the Path Collective platform, the pipeline that edits my podcast, and the AI system I run my own business on.
+
+Portrait right (laptop), small above the text (phone).
+
+Three hats, three columns under the text, each card is a link to its section. Consulting is the dark card (it pays the bills):
+1. Kicker: Soulcraft · founder · Title: Tech and AI consulting · Text: 15 years in tech, consulting and product, at the service of this world. Less admin, fixed prices, and it starts with a free chat. · Link: See how I can help ↓ (#services)
+2. Kicker: Podcast · host · Title: Behind The Practice · Text: The podcast where facilitators are heard for the depth of their work. · Link: Listen ↓ (#podcast)
+3. Kicker: Community platform · co-founder · Title: Path Collective · Text: Dance, movement, sober parties, art and music. The soft launch is running. · Link: Tell me about it ↓ (#path)
+
+Closing line: Different hats, different channels, different tools. *One purpose: to serve.* + Instagram pill @eduardo.mexaus
+
+Retired 2026-12-10: the H1 "Less admin, more time holding the room." (now the consulting H2), the hero buttons, and the separate About section.
 
 House rule: never use the em dash character anywhere on the site.
 
@@ -75,28 +85,11 @@ Three quotes, copied word for word from Google, attributed with the name as Goog
 Link: Read all reviews on Google → (the Business Profile, never the write-a-review link)
 The write-a-review link is never on the page: it goes privately to every client at handover (Google does not allow asking only the happy ones).
 
-## About (`#about`)
-
-Eyebrow: About
-
-H2: I'm Eduardo. I build for the people who hold the room.
-
-P1: I grew up in Mexico City and have built my life in Australia for almost a decade, somewhere between technology, conscious community and the dance floor. My days go into building tools for wellness businesses. My evenings go into the rooms they hold.
-
-P2 (new in v2): You might know me from the interviews: I sit down with facilitators, studio owners and event hosts to hear how they really work. Behind the camera, I'm a builder: I built the Path Collective platform, the pipeline that edits my podcast, and the AI system I run my own business on.
-
-The three hats (each a small card with a link):
-- **Soulcraft**, founder. Where I put 15 years in tech, consulting and product at the service of this world.
-- **Behind The Practice**, host. The podcast where facilitators are heard for the depth of their work. → Listen (`#podcast`)
-- **Path Collective**, co-founder. A platform to find and book trusted wellness events and facilitators. Soft launching now. → pathcollective.com
-
-Closing line: Different hats, different channels, different tools. *One purpose: to serve.* + Instagram pill @eduardo.mexaus
-
 ## Consulting services (`#services`)
 
 Eyebrow: Consulting services
-H2: What I can help with
-Intro: Plain-language help with the admin behind your business. Fixed prices, no jargon, nothing you don't need.
+H2 (#38, moved from the hero 2026-12-10): **Less admin, more time holding the room.**
+Intro: I use software and AI to take care of the admin behind holistic centres, studios and event hosts: enquiries, bookings, follow-ups and social posting. Fixed prices, no jargon, nothing you don't need.
 
 Card shape (design pass #50): the client's problem in their words first (italic quote), then the service name (kept for search), one short fix, then the gain line.
 
