@@ -384,3 +384,7 @@ html{scroll-padding-top:72px}
 .section--night .btn--rose,.section--night .btn--rose:hover{color:var(--ink)}
 .door{border-top:4px solid transparent}
 .door.door--main{border-top-color:var(--euc-deep)}
+.leave{list-style:none;counter-reset:leave;padding:0;margin:0 0 1.5rem;display:grid;gap:.9rem}
+.leave li{counter-increment:leave;position:relative;padding-left:2.6rem}
+.leave li::before{content:counter(leave);position:absolute;left:0;top:-.2rem;font-family:var(--display);font-size:1.75rem;line-height:1;color:var(--euc-deep)}
+.leave strong{display:block;font-weight:600}
