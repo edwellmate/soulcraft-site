@@ -184,7 +184,7 @@ try {
 const js = await readFile(new URL('../main.js', import.meta.url), 'utf8');
 const constant = (name) => (js.match(new RegExp(`${name}\\s*=\\s*"([^"]*)"`)) || [])[1] || '';
 
-for (const name of ['STRIPE_LINK', 'BOOKING_URL', 'FORM_ENDPOINT']) {
+for (const name of ['FORM_ENDPOINT']) {   // v2 (2026-12-10): no Stripe link or booking URL on the site
   const url = constant(name);
   if (!url) { fail(name, 'empty in main.js, so the page falls back to mailto'); continue; }
   try {

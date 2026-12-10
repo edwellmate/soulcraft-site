@@ -323,3 +323,29 @@ html{scroll-padding-top:72px}
 .footer__logo img{height:40px;width:auto;opacity:.95}
 .footer__col .iconlink span{white-space:nowrap}
 @media (min-width:860px){.footer__grid{grid-template-columns:1fr 1.05fr 1.25fr 1.15fr;gap:2rem 2.5rem}}
+
+/* ---------- v2: free chat form, services foot, reviews (Ed, 2026-12-10) ---------- */
+.chat-form{display:grid;gap:1rem;margin-top:1.5rem}
+@media (min-width:620px){.chat-form{grid-template-columns:1fr 1fr}.chat-form__row--full{grid-column:1 / -1}}
+.chat-form__row{display:flex;flex-direction:column;gap:.35rem}
+.chat-form label{font-weight:500;font-size:.95rem}
+.chat-form input,.chat-form select,.chat-form textarea{
+  width:100%;min-height:48px;padding:.6rem .95rem;border-radius:10px;
+  border:1px solid var(--hair);background:var(--white);color:var(--ink);font:400 1rem var(--body);
+}
+.chat-form textarea{resize:vertical}
+.chat-form input::placeholder{color:var(--stone)}
+.chat-form input:focus-visible,.chat-form select:focus-visible,.chat-form textarea:focus-visible{outline:3px solid var(--euc);outline-offset:1px}
+.chat-form .btn{align-self:flex-start}
+.chat-form__note{margin:.25rem 0 0}
+.chat-form__hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.services__foot{margin-top:1.75rem;max-width:48rem}
+.services__foot p{margin:0 0 .4rem}
+.reviews{margin-top:2.5rem}
+.review{margin:0}
+.review blockquote{margin:0 0 .75rem;font-family:var(--display);font-style:italic}
+.review figcaption{font-size:.9rem;color:var(--stone)}
+.reviews__more{margin-top:1rem}
+.prose{max-width:42rem}
+.prose h2{font-size:1.35rem;margin:2rem 0 .5rem}
+.chat-form[hidden]{display:none}

@@ -138,6 +138,13 @@ edited in Hostinger's **DNS Zone**, NOT Route 53. The apex currently shows Hosti
 
 ## Part E, Booking links (Stripe + Microsoft Bookings)
 
+> **Superseded by v2 (Ed, 2026-12-10):** no Stripe link, no booking URL, no price on the site. The `#quick-win` section is a free 30-minute chat request form that posts to `FORM_ENDPOINT` with `source: "chat-request"`; the Lambda emails Ed the answers by SNS and he replies with his TidyCal link. See `docs/CONTENT.md`.
+
+**Done 2026-12-10 (agent, in Ed's console):** new Lambda code deployed; SNS topic `soulcraft-chat-requests` (Standard, ap-southeast-2) with an email subscription to eduardo@soulcraft.me; inline policy `publish-soulcraft-chat-requests` on role `soulcraft-newsletter-role-euhfac7r` (sns:Publish on that topic only); `NOTIFY_TOPIC_ARN` set; timeout raised from 3 to 10 seconds (the SNS client cold start overran 3 seconds and the Function URL returned Internal Server Error).
+
+After v2 is live: deactivate the A$159 Payment Link in Stripe, and paste the updated `soulcraft-newsletter-lambda.js` into the Lambda console (it needs `NOTIFY_TOPIC_ARN` set, or chat requests return 503 and the page shows the email-me message).
+
+
 1. **Microsoft Bookings → new service**: "Quick-Win Session", 60 min, online (Teams),
    Monday–Wednesday 10am–4pm Melbourne. Publish the booking page as **public**
    (no Microsoft 365 sign-in) and copy its URL.

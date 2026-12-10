@@ -10,6 +10,7 @@ frontend:
       - index.html
       - thanks.html
       - welcome.html
+      - privacy.html
       - styles.css
       - main.js
       - thanks.js

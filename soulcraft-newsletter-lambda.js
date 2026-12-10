@@ -13,7 +13,8 @@
  *   SENDER_GROUP_AI  (optional), second group for source=ai-learning (drives the guide automation)
  *   SENDER_GROUP_ID  (optional), Sender group id; defaults to 'b8zpn3'
  *                                 ("Wellmate Podcast")
- *   NOTIFY_TOPIC_ARN (optional), SNS topic ARN to email you on each signup.
+ *   NOTIFY_TOPIC_ARN (optional for signups, REQUIRED for chat requests), SNS topic ARN
+ *                                 to email you on each signup and each chat request.
  *                                 If unset, no notification is sent (signup
  *                                 still works). Needs sns:Publish on the role.
  *
@@ -41,10 +42,11 @@ exports.handler = async (event) => {
   // Accept JSON or form-encoded.
   let email = '';
   let source = 'join';
+  let parsed = {};
   try {
     const ct = (headerVal(event, 'content-type') || '').toLowerCase();
     if (ct.includes('application/json')) {
-      var parsed = JSON.parse(raw);
+      parsed = JSON.parse(raw) || {};
       email = ((parsed.email) || '').toString().trim();
       source = ((parsed.source) || 'join').toString().slice(0, 40);
     } else {
@@ -55,6 +57,11 @@ exports.handler = async (event) => {
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
     return json(400, { ok: false, error: 'invalid_email' });
   }
+
+  // Free 30-minute chat request (v2, 2026-12-10): the answers go to Ed by SNS email
+  // so he can score the lead. Never added to Sender: asking for a chat is not
+  // consent to the newsletter.
+  if (source === 'chat-request') return chatRequest(email, parsed);
 
   const body = {
     email,
@@ -118,6 +125,35 @@ async function notify(email, source) {
       Message: `New signup on soulcraft.me (${source}):\n\n${email}\n\nAdded to group: ${SENDER_GROUP_ID}`,
     }));
   } catch (_) { /* notification is best-effort */ }
+}
+
+const CHAT_FIELDS = [
+  ['name', 'Name'], ['business', 'Business'], ['link', 'Website or Instagram'],
+  ['kind', 'Kind of business'], ['pain', 'What eats their week'],
+  ['tools', 'Tools they pay for'], ['hours', 'Five more hours would go to'],
+];
+
+async function chatRequest(email, p) {
+  if (p.website) return json(200, { ok: true });   // honeypot filled: a bot, drop it quietly
+  const v = (k, max) => ((p[k] || '').toString().trim()).slice(0, max || 1000);
+  if (!v('name') || !v('business') || !v('kind') || !v('pain')) {
+    return json(400, { ok: false, error: 'missing_fields' });
+  }
+  const TopicArn = process.env.NOTIFY_TOPIC_ARN;
+  if (!TopicArn) return json(503, { ok: false, error: 'notify_not_configured' });   // never lose a lead silently
+  const lines = CHAT_FIELDS.map(([k, label]) => `${label}: ${v(k) || '(blank)'}`);
+  try {
+    const { SNSClient, PublishCommand } = require('@aws-sdk/client-sns');
+    await new SNSClient({}).send(new PublishCommand({
+      TopicArn,
+      Subject: `Chat request: ${v('business', 60)}`.replace(/[\r\n]/g, ' '),
+      Message: `Free 30-minute chat request on soulcraft.me\n\nEmail: ${email}\n${lines.join('\n')}\n\nScore it with the filter (8 to 12: send the TidyCal link; 5 to 7: guide and three questions; under 5: a friendly no).`,
+    }));
+  } catch (err) {
+    console.error('chat_notify_error', String(err).slice(0, 300));
+    return json(502, { ok: false, error: 'notify_failed' });
+  }
+  return json(200, { ok: true });
 }
 
 function headerVal(event, name) {
