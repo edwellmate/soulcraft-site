@@ -166,7 +166,7 @@ Eyebrow: You're in
 H1: **Thank you. That's all it takes.**
 Lede: One email now and then, never more than that. New episodes of Behind The Practice, the occasional quick win worth sharing, and what's new across Soulcraft and Path Collective.
 P: A short welcome is on its way to your inbox. If it isn't there in a few minutes, check the spam folder once, then write to me and I'll sort it.
-Card "While you're here": Listen to the latest episode → (#podcast) · Book a free 30-minute chat → (#quick-win), small line under it: "Half an hour on how you actually run things, and where your hours are going." (v2, no price) · Meet Path Collective → (#path)
+Card "While you're here": Listen to the latest episode → (#podcast) · Book a free 30-minute chat → (#quick-win), small line under it: "Half an hour on how you actually run things, and where your hours are going." (v2, no price) · Meet Path Collective → (#path), small line: the same Path sentence as the welcome email (2026-12-10)
 Then the "Something to listen to" block from thanks.html, eyebrow "Start here".
 
 ## Welcome email (sent by Sender when someone joins the list)
@@ -174,9 +174,9 @@ Then the "Something to listen to" block from thanks.html, eyebrow "Start here".
 Subject: Welcome to Soulcraft · Preheader: One email now and then. Here is what to expect.
 Eyebrow: Welcome · H1: **You're in. Thank you.**
 Greeting: Hey, · Intro: Thanks for leaving your email. Here is the deal: one email now and then, never more. When there is a new episode of Behind The Practice, a quick win worth sharing, or news from Path Collective, you will hear about it. When there isn't, you won't hear from me.
-Three cards (not numbered, they are not a sequence): **Behind The Practice** · **Quick wins** · **Path Collective** (copy in `email/welcome.html`).
+Three cards (not numbered, they are not a sequence): **Behind The Practice** · **Quick wins** · **Path Collective** (copy in `email/welcome.html`). Path card (Ed, 2026-12-10): A community platform for dance, movement, sober parties, art and music, and the facilitators who hold them. The soft launch is running, and it's open to join.
 Pull line: If something is eating your week, hit reply and tell me. I read every one.
-CTA: Book a free 30-minute chat (→ #quick-win), then "Half an hour on how you actually run your business, and where your hours are going." (v2; Ed pastes it into Sender after approval) Sign-off: "With gratitude," / "Eduardo".
+CTA: Book a free 30-minute chat (→ #quick-win), then "Half an hour on how you actually run your business, and where your hours are going." (v2; approved by Ed 2026-12-10 and pasted into Sender) Sign-off: "With gratitude," / "Eduardo".
 Footer: "You are getting this because you signed up at soulcraft.me. Unsubscribe any time, one click, no questions." The unsubscribe href must be Sender's `{$unsubscribe_link}` tag; `{$unsubscribe}` does not resolve.
 
 **Ed edited this copy directly in Sender on 2026-10-05** (greeting, removing the "$149, Tuesday to Thursday, online" clause (the price at the time; it is $159 from 2026-10-05), and the sign-off) and the repo was synced to match the delivered email. The repo is the source of truth: make copy changes here first, then paste into Sender, never the other way round, or the next paste reverts them.
