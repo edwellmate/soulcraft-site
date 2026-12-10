@@ -168,7 +168,7 @@ P: AI tools worth trying, problems facilitators bring me, and what I'm building.
 
 Card: portrait · **@eduardo.mexaus** · Eduardo Rivas, Melbourne · button **Follow** (instagram.com/eduardo.mexaus)
 
-Under the card: Also on · Path Collective only (path.click/eduardo, Ed's Path profile), one centred link-preview card (photo, title, one line, domain). TikTok and LinkedIn cards removed from this section (Ed, 2026-12-11); they stay in the footer. No Facebook (Ed). No personal YouTube until it has videos (Shorts planned from January 2027). Path card line, from Ed's own Path bio: "The tech guy for conscious businesses, and host of Behind the Practice."
+No "Also on" under the Instagram card (Ed, 2026-12-11). The Path profile link moved into the Path Collective section: one white card on the left holds the logo and, under it, a profile row (round photo, "Eduardo Rivas on Path Collective", "The tech guy for conscious businesses, and host of Behind the Practice.", "View my profile", path.click/eduardo). TikTok and LinkedIn stay in the footer. No Facebook (Ed). No personal YouTube until it has videos (Shorts planned from January 2027).
 
 ## Welcome page (`welcome.html`, shown after signing up)
 
