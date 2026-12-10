@@ -190,7 +190,7 @@ var FORM_ENDPOINT = "https://opa4vcnq7gnw4dudy2lbhn6rf40tfdfr.lambda-url.ap-sout
   }
 })();
 
-/* Podcast tabs: one player area, YouTube by default. Spotify and Apple load only when picked. */
+/* Podcast tabs: one player area, YouTube first. Spotify and Apple load the first time they show. */
 (function () {
   var tabs = document.querySelectorAll(".tabs .tab");
   if (!tabs.length) return;
@@ -207,12 +207,37 @@ var FORM_ENDPOINT = "https://opa4vcnq7gnw4dudy2lbhn6rf40tfdfr.lambda-url.ap-sout
     }
     if (focus) t.focus();
   }
+  /* Auto-rotate YouTube, Spotify, Apple every 4 s while the player is on screen (Ed, 2026-12-11).
+     Pauses on hover or focus, stops for good once the visitor picks a tab or clicks into a player,
+     and never runs with reduced motion. */
+  var player = document.querySelector(".player"), timer = null, stopped = false, inView = false, held = false;
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function current() { for (var i = 0; i < tabs.length; i++) if (tabs[i].getAttribute("aria-selected") === "true") return i; return 0; }
+  function tick() { pick(tabs[(current() + 1) % tabs.length]); }
+  function sync() {
+    var run = !stopped && !reduce && inView && !held && !document.hidden;
+    if (run && !timer) timer = setInterval(tick, 4000);
+    if (!run && timer) { clearInterval(timer); timer = null; }
+  }
+  function stop() { stopped = true; sync(); }
+  if (player && !reduce && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) { inView = es[0].isIntersecting; sync(); }, { threshold: 0.5 }).observe(player);
+    player.addEventListener("mouseenter", function () { held = true; sync(); });
+    player.addEventListener("mouseleave", function () { held = false; sync(); });
+    player.addEventListener("focusin", function () { held = true; sync(); });
+    player.addEventListener("focusout", function () { held = false; sync(); });
+    player.addEventListener("touchstart", stop, { passive: true });
+    document.addEventListener("visibilitychange", sync);
+    window.addEventListener("blur", function () {
+      setTimeout(function () { var a = document.activeElement; if (a && a.tagName === "IFRAME" && player.contains(a)) stop(); }, 0);
+    });
+  }
   for (var i = 0; i < tabs.length; i++) {
-    tabs[i].addEventListener("click", function () { pick(this); });
+    tabs[i].addEventListener("click", function () { stop(); pick(this); });
     tabs[i].addEventListener("keydown", function (e) {
       var k = Array.prototype.indexOf.call(tabs, this), n = tabs.length;
-      if (e.key === "ArrowRight") { e.preventDefault(); pick(tabs[(k + 1) % n], true); }
-      if (e.key === "ArrowLeft") { e.preventDefault(); pick(tabs[(k + n - 1) % n], true); }
+      if (e.key === "ArrowRight") { e.preventDefault(); stop(); pick(tabs[(k + 1) % n], true); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); stop(); pick(tabs[(k + n - 1) % n], true); }
     });
   }
 })();
