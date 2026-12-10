@@ -40,18 +40,15 @@ House rule: never use the em dash character anywhere on the site.
 
 ## Free chat (`#quick-win`, anchor kept so old links and the welcome email still land here)
 
-Layout (design pass #50): two balanced columns. Left is the pitch (eyebrow, H2, intro, list, how it works, the "not sure yet" line); right is the form in its own card. Stacks on mobile, pitch first.
+Layout (design pass #50): two balanced columns. Left is the pitch (eyebrow, H2, short intro, the "rather just talk" line); right is the form in its own card. Stacks on mobile, pitch first.
 
 Eyebrow: Free · 30 minutes · online or in Melbourne
 
 H2: Tell me what's eating your week.
 
-Intro: A few questions first, so our half hour goes on your real problems: the enquiries, the bookings, the follow-ups, *the spreadsheet you're slightly embarrassed about*. If I can help, I'll send you a time. If I can't, I'll say so and point you somewhere better.
+Intro (trimmed 2026-12-10, Ed: "way less information"): A few questions first, so our half hour goes on your real problems. If I can help, I'll send you a time. If I can't, I'll point you somewhere better.
 
-You leave the chat with (list):
-- The one or two changes that would give you the most hours back.
-- What each would cost, as a fixed price, so there are no surprises.
-- An honest answer about whether you need me at all.
+Under the intro, small: Rather just talk? Email eduardo@soulcraft.me or message me on Instagram. · @eduardo.mexaus
 
 Form (right column, own card; two fields per row when the card is wide enough), label then field:
 - Your name
@@ -68,14 +65,12 @@ Form (right column, own card; two fields per row when the card is wide enough), 
 
 Messages: success "Thank you. I'll read this properly and reply within one working day with a time." · error "That didn't go through, email me instead at eduardo@soulcraft.me."
 
-Under the list (left column, small callout): **If we go ahead:** a fixed price before anything starts, half up front, and the second half only once it's working.
+You leave the chat with (three cards under the form, replacing "What happens next", Ed 2026-12-10):
+1. **Your biggest wins**: The one or two changes that would give you the most hours back.
+2. **A fixed price**: What each would cost, before anything starts. No surprises.
+3. **An honest answer**: Whether you need me at all. *Sometimes you don't.*
 
-Foot of the left column: "Not sure yet? Email eduardo@soulcraft.me or message me on Instagram. A message costs nothing." · @eduardo.mexaus
-
-What happens next (three steps under the card):
-1. **Chat**, Thirty minutes, free. We talk about how things really run.
-2. **Quick win**, One fix that gives you hours back this month, at a fixed price.
-3. **Grow when you're ready**, If and when you want more, we build it in small steps, *on what you already own*.
+Retired 2026-12-10: the "You leave the chat with" bullet list, the "If we go ahead" payment-terms line (Ed explains it in the chat), and the "What happens next" steps.
 
 ## Reviews (`#reviews`, built now, **hidden** until there are three Google reviews)
 
