@@ -125,15 +125,15 @@ Intro: Conversations with the facilitators and community builders who quietly se
 
 Pull quote: You don't need followers or likes. *You need a stage, and the one person who needed to hear it.*
 
-(Embeds: Spotify show · Apple Podcasts · YouTube playlist, attributes copied exactly from `docs/_wellmate-episodes-section.html`.)
+Layout (design pass #50, 2026-12-10): two columns. Left: one YouTube player, then "Also on" chips (Spotify · Apple Podcasts · YouTube). Right: the pull quote, then the guest card. Replaces three side-by-side embeds of uneven heights.
 
-Be a guest, H3: Come on the show
+Be a guest card, H3: Come on the show
 If you hold space and care about co-creation, there's a seat here for you.
-- You've got stories worth telling, of challenge, of inspiration, of what the work has taught you.
-- You do work that's hard to compress into a clip, and you'd rather talk about it properly.
+- You've got stories worth telling: of challenge, of inspiration, of what the work has taught you.
 - You want to be heard for the depth of the practice, not your posting schedule.
-- You're up for an honest, unhurried conversation, no script, no selling.
-Reach out at [eduardo@soulcraft.me] or [send me a message on Instagram].
+- You're up for an honest, unhurried conversation. No script, no selling.
+Button: Be a guest (mailto, subject "Behind The Practice") · link: or message me on Instagram
+(Dropped 2026-12-10: "You do work that's hard to compress into a clip".)
 
 ## Path Collective (`#path`)
 
