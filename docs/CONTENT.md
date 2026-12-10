@@ -1,4 +1,9 @@
-# soulcraft.me, Content (v1, final copy)
+# soulcraft.me, Content (v2 DRAFT, 2026-12-10, waiting on Ed's approval)
+
+> v2 follows the strategy of 8 and 9 Dec 2026: business clients who can pay (centres, studios, retreat
+> hosts, event and festival organisers, clinics), no price on the page, a free 30-minute chat behind a
+> short form, reviews hidden until there are three. Lines marked **[ED PICK]** have options. Once Ed
+> approves, this banner goes and the HTML follows this file.
 
 Every visible sentence on the site comes from here. Do not add claims, prices, client names or features. Minor punctuation fixes for layout are fine; new sentences are not, park them as a question instead.
 
@@ -12,44 +17,66 @@ About · Consulting · Podcast · Path Collective (no button in the header)
 
 ## Hero (`#top`)
 
-Eyebrow: Soulcraft · Technology for the wellness world
+Eyebrow: Soulcraft · Tech and AI for conscious businesses
 
-H1: **Technology that supports the work you actually do.**
+H1 **[ED PICK]** (#38):
+1. **Less admin, more time holding the room.** (recommended: the reader's own words, names the trade)
+2. **Get your week back from the admin.**
+3. **Your tools should be doing more of the work than you are.**
 
-Sub: I help facilitators, community builders and small practices make their tools work for them, starting with one small, useful thing, and growing from there.
+Sub: I'm the tech guy for conscious businesses. I use software and AI to take care of the admin, things like enquiries, bookings, follow-ups and social posting, so holistic centres, studios and event hosts get their time back to focus on what they love.
 
-Primary CTA (button, scrolls to #quick-win): Start with a Quick-Win Session ↓
+Primary CTA (button, scrolls to #quick-win): Book a free 30-minute chat ↓
 Secondary (a second pill, rose with ink text, beside the first): Listen to Behind The Practice ↓ (→ #podcast)
 
 House rule: never use the em dash character anywhere on the site.
 
 
-## Quick-Win Session (`#quick-win`)
+## Free chat (`#quick-win`, anchor kept so old links and the welcome email still land here)
 
 Eyebrow: Start here
 
-H2: Start with a Quick-Win Session
+H2: Start with a free 30-minute chat
 
-Price line: **$159** · 60 minutes · online or in Melbourne
+Meta line: **Free** · 30 minutes · online or in Melbourne
 
-Intro: We look at how you actually run your practice, bookings, payments, follow-ups, content, the spreadsheet you're slightly embarrassed about, and find the one change that pays off this month.
+Intro: Tell me a little about your business first, so the half hour goes on your real problems: the enquiries, the bookings, the follow-ups, *the spreadsheet you're slightly embarrassed about*. If I can help, I'll send you a time. If I can't, I'll say so and point you somewhere better.
 
-You leave with (list):
-- A one-page note: the quick win, what it costs, and how to do it.
-- A clear "what I'd do next" if you ever want to go further, no pressure to.
+You leave the chat with (list):
+- The one or two changes that would give you the most hours back.
+- What each would cost, as a fixed price, so there are no surprises.
 - An honest answer about whether you need me at all.
 
-Credit line: If we go on to build something together within 30 days, the $159 comes off the first invoice.
+Form (left column), label then field:
+- Your name
+- Email
+- Business name
+- Website or Instagram
+- What kind of business is it? (select: A studio or centre · Retreats · Events or festivals · A clinic · A solo practice · Something else)
+- What eats most of your week? (textarea)
+- Which tools do you pay for each month? (one line; hint: "Booking system, email, website, anything else")
+- If you had five more hours a week, where would they go? (textarea, optional)
+- Button: Request a chat
+- Under the button, small: Takes two minutes. I reply within one working day. Privacy (→ privacy.html)
 
-Flow line: Pay, then pick a time that suits you. Sessions run Tuesday to Thursday, 10am to 4pm Melbourne. If none of the times work, email me at eduardo@soulcraft.me and we'll lock one in together.
+Messages: success "Thank you. I'll read this properly and reply within one working day with a time." · error "That didn't go through, email me instead at eduardo@soulcraft.me."
 
-Button: Book a Quick-Win Session
-Below button: Not sure yet? Email eduardo@soulcraft.me or message me on Instagram. A message costs nothing.
+Side column (right): **How it works after the chat.** If we go ahead, you get a fixed price before anything starts: half up front, and the second half only once it's working. Most fixes pay for themselves within three months.
+
+Card footer, full width (unchanged): "Not sure yet? Email eduardo@soulcraft.me or message me on Instagram. A message costs nothing." · @eduardo.mexaus
 
 What happens next (three steps under the card):
-1. **Chat**, Book a Quick-Win Session or just say hi. We talk about how things really run.
-2. **Quick win**, You get one small change you can make this month, and a plain note on what's possible later.
-3. **Grow when you're ready**, If and when you want more, we build it in small, affordable steps, on what you already own.
+1. **Chat**, Thirty minutes, free. We talk about how things really run.
+2. **Quick win**, One fix that gives you hours back this month, at a fixed price.
+3. **Grow when you're ready**, If and when you want more, we build it in small steps, *on what you already own*.
+
+## Reviews (`#reviews`, built now, **hidden** until there are three Google reviews)
+
+Sits between the chat card and "What happens next". Stays `hidden` until the Business Profile has three reviews (Ed, 2026-12-10).
+Eyebrow: Kind words
+Three quotes, copied word for word from Google, attributed with the name as Google shows it.
+Link: Read all reviews on Google → (the Business Profile, never the write-a-review link)
+The write-a-review link is never on the page: it goes privately to every client at handover (Google does not allow asking only the happy ones).
 
 Card footer, full width under both columns (Ed, 2026-10-05): "Not sure yet? Email eduardo@soulcraft.me or message me on Instagram. A message costs nothing." · @eduardo.mexaus
 
@@ -59,7 +86,9 @@ Eyebrow: About
 
 H2: I'm Eduardo. I build for the people who hold the room.
 
-P1: I grew up in Mexico City and have built my life in Australia for almost a decade, somewhere between technology, conscious community and the dance floor. My days go into building tools for wellness facilitators and community builders. My evenings go into the rooms they hold.
+P1: I grew up in Mexico City and have built my life in Australia for almost a decade, somewhere between technology, conscious community and the dance floor. My days go into building tools for wellness businesses. My evenings go into the rooms they hold.
+
+P2 (new in v2): You might know me from the interviews: I sit down with facilitators, studio owners and event hosts to hear how they really work. Behind the camera, I'm a builder: I built the Path Collective platform, the pipeline that edits my podcast, and the AI system I run my own business on.
 
 The three hats (each a small card with a link):
 - **Soulcraft**, founder. Where I put 15 years in tech, consulting and product at the service of this world.
@@ -72,16 +101,25 @@ Closing line: Different hats, different channels, different tools. *One purpose:
 
 Eyebrow: Consulting services
 H2: What I can help with
-Intro: Plain-language help with the technology behind your practice. No jargon, nothing you don't need.
+Intro: Plain-language help with the admin behind your business. Fixed prices, no jargon, nothing you don't need.
 
-**Your tools, working together**
-Bookings, payments, emails, a course, your client list. You're probably already paying for most of what you need. I make it all work together so you stop juggling, before you buy anything new.
+**Enquiries that don't go cold** (catalogue B1, B2)
+Questions arriving on Instagram, email, the website and WhatsApp, all landing in one place with a quick reply and a next step. For the questions you answer ten times a day (prices, what to bring, parking), an AI assistant that answers from information you've approved and hands anything unusual to you.
 
-**A helper for the repetitive stuff**
-The research, updates and admin you do by hand every week. I set up a small AI assistant that does the digging inside the tools you already use. You stay in charge; you just stop doing the boring part.
+**Fewer no-shows, more people coming back** (Q2, B4)
+Reminders, a card on file and your cancellation policy switched on in the booking tool you already have. Then a thank-you, a review request and a next-step offer after someone's first visit, sent for you.
+
+**Less time on the paperwork** (Q3, Q1)
+Notes, quotes and follow-up emails that write themselves after a meeting. And a look at what you pay for each month: what to cancel, and what you already own but don't use.
 
 **Someone to call**
 When something breaks, or you want a small change, you message me and it gets done. A few hours a month, no tickets, no tech-speak. We agree the details once we've met.
+
+Tools line (#36, small and muted, under the cards) **[ED PICK: confirm only tools you've genuinely worked in]**: I work with what you already have: Squarespace, Wix, WordPress, Stripe, Xero, Google Workspace, Microsoft 365, Canva, Notion, Zapier, Make, Mailchimp, Sender, Claude and ChatGPT.
+
+Data line (one sentence under the tools line): Your accounts stay in your name, client health details never go into AI, and you approve anything before it goes live.
+
+(The catalogue IDs in brackets are for us, not the page. Bookings, ticketing and listings for events stay with Path Collective and are never offered here.)
 
 (AI learning has its own section; it is no longer a service card.)
 
@@ -136,7 +174,7 @@ Eyebrow: You're in
 H1: **Thank you. That's all it takes.**
 Lede: One email now and then, never more than that. New episodes of Behind The Practice, the occasional quick win worth sharing, and what's new across Soulcraft and Path Collective.
 P: A short welcome is on its way to your inbox. If it isn't there in a few minutes, check the spam folder once, then write to me and I'll sort it.
-Card "While you're here": Listen to the latest episode → (#podcast) · See what a Quick-Win Session is → (#quick-win) · Meet Path Collective → (#path)
+Card "While you're here": Listen to the latest episode → (#podcast) · Book a free 30-minute chat → (#quick-win), small line under it: "Half an hour on how you actually run things, and where your hours are going." (v2, no price) · Meet Path Collective → (#path)
 Then the "Something to listen to" block from thanks.html, eyebrow "Start here".
 
 ## Welcome email (sent by Sender when someone joins the list)
@@ -146,25 +184,26 @@ Eyebrow: Welcome · H1: **You're in. Thank you.**
 Greeting: Hey, · Intro: Thanks for leaving your email. Here is the deal: one email now and then, never more. When there is a new episode of Behind The Practice, a quick win worth sharing, or news from Path Collective, you will hear about it. When there isn't, you won't hear from me.
 Three cards (not numbered, they are not a sequence): **Behind The Practice** · **Quick wins** · **Path Collective** (copy in `email/welcome.html`).
 Pull line: If something is eating your week, hit reply and tell me. I read every one.
-CTA: Book a Quick-Win Session (→ #quick-win), then "A 60-minute look at how you actually run your practice, and the one change that pays off this month." Sign-off: "With gratitude," / "Eduardo".
+CTA: Book a free 30-minute chat (→ #quick-win), then "Half an hour on how you actually run your business, and where your hours are going." (v2; Ed pastes it into Sender after approval) Sign-off: "With gratitude," / "Eduardo".
 Footer: "You are getting this because you signed up at soulcraft.me. Unsubscribe any time, one click, no questions." The unsubscribe href must be Sender's `{$unsubscribe_link}` tag; `{$unsubscribe}` does not resolve.
 
 **Ed edited this copy directly in Sender on 2026-10-05** (greeting, removing the "$149, Tuesday to Thursday, online" clause (the price at the time; it is $159 from 2026-10-05), and the sign-off) and the repo was synced to match the delivered email. The repo is the source of truth: make copy changes here first, then paste into Sender, never the other way round, or the next paste reverts them.
 
 ## Footer
 
-Column Consulting · Soulcraft: Book a Quick-Win Session · Consulting
+Column Consulting · Soulcraft: Book a free chat · Consulting
 Column Podcast: Spotify · Apple Podcasts · YouTube
 Column Elsewhere: Path Collective (pathcollective.com) · Instagram
 Column Contact: eduardo@soulcraft.me · Melbourne, Australia
 
-Legal: © 2026 Eduardo Rivas · soulcraft.me
+Legal: © 2026 Eduardo Rivas · soulcraft.me · Privacy (→ privacy.html, v2, #37)
 
 ## Meta
 
-Title: Soulcraft · Technology that supports the work you actually do
-Description: Soulcraft is Eduardo Rivas's tech and AI practice for wellness facilitators, community builders and small practices. Start with a $159 Quick-Win Session.
-OG image text: soulcraft, Technology that supports the work you actually do.
+Title: Soulcraft · [the chosen H1]
+Description: Soulcraft is Eduardo Rivas's tech and AI practice for conscious businesses: holistic centres, studios, retreat and event hosts. Less admin, fixed prices. Start with a free 30-minute chat.
+OG image text: soulcraft, [the chosen H1] (the OG image is regenerated once the H1 is picked).
+JSON-LD: no Offer price. sameAs adds the Google Business Profile URL (Ed sends it).
 
 
 ---
