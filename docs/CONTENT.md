@@ -125,7 +125,7 @@ Intro: Conversations with the facilitators and community builders who quietly se
 
 Pull quote: You don't need followers or likes. *You need a stage, and the one person who needed to hear it.*
 
-Layout (design pass #50, 2026-12-10): two columns. Left: one YouTube player, then "Also on" chips (Spotify · Apple Podcasts · YouTube). Right: the pull quote, then the guest card. Replaces three side-by-side embeds of uneven heights.
+Layout (design pass #50, 2026-12-10): two columns. Left: one YouTube player (the Behind The Practice playlist, full episodes only), then "Also on" chips (Spotify · Apple Podcasts · YouTube). Right: the pull quote, then the guest card. Replaces three side-by-side embeds of uneven heights.
 
 Be a guest card, H3: Come on the show
 If you hold space and care about co-creation, there's a seat here for you.
