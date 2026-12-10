@@ -74,10 +74,10 @@ Retired 2026-12-10: the bullet list version, the "If we go ahead" payment-terms 
 
 ## Reviews (`#reviews`, built now, **hidden** until there are three Google reviews)
 
-Sits between the chat card and "What happens next". Stays `hidden` until the Business Profile has three reviews (Ed, 2026-12-10).
+Sits under the chat section. Stays `hidden` until the Business Profile has three reviews (Ed, 2026-12-10).
 Eyebrow: Kind words
 Three quotes, copied word for word from Google, attributed with the name as Google shows it.
-Link: Read all reviews on Google → (the Business Profile, never the write-a-review link)
+Link: Read all reviews on Google → https://maps.google.com/?cid=14830349030720040074 (the Business Profile, never the write-a-review link)
 The write-a-review link is never on the page: it goes privately to every client at handover (Google does not allow asking only the happy ones).
 
 ## Consulting services (`#services`)
@@ -195,7 +195,7 @@ Legal: © 2026 Eduardo Rivas · soulcraft.me · Privacy (→ privacy.html, v2, #
 Title: Soulcraft · Less admin, more time holding the room
 Description: Soulcraft is Eduardo Rivas's tech and AI practice for conscious businesses: holistic centres, studios, retreat and event hosts. Less admin, fixed prices. Start with a free 30-minute chat.
 OG image text: soulcraft, Less admin, more time holding the room (the OG image is regenerated once the H1 is picked).
-JSON-LD: no Offer price. sameAs adds the Google Business Profile URL (Ed sends it).
+JSON-LD: no Offer price. sameAs includes the Google Business Profile URL (https://maps.google.com/?cid=14830349030720040074, added 2026-12-10).
 
 
 ---
