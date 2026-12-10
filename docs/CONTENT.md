@@ -77,7 +77,7 @@ Retired 2026-12-10: the bullet list version, the "If we go ahead" payment-terms 
 Sits under the chat section. Stays `hidden` until the Business Profile has three reviews (Ed, 2026-12-10).
 Eyebrow: Kind words
 Three quotes, copied word for word from Google, attributed with the name as Google shows it.
-Link: Read all reviews on Google → https://maps.google.com/?cid=14830349030720040074 (the Business Profile, never the write-a-review link)
+Link: Read all reviews on Google → https://search.google.com/local/reviews?placeid=ChIJGYRVP-PBVmIRlV4h1CTqeG0 (the cid Maps link opens an empty card for this service-area profile) (the Business Profile, never the write-a-review link)
 The write-a-review link is never on the page: it goes privately to every client at handover (Google does not allow asking only the happy ones).
 
 ## Consulting services (`#services`)
