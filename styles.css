@@ -273,6 +273,7 @@ a:hover{color:var(--accent-hover)}
 .preview__body strong{font-size:.9375rem}
 .preview__body span{font-size:.875rem;color:var(--muted)}
 .preview__body small{margin-top:.25rem;font-size:.8125rem;color:var(--muted)}
+.previews--single{grid-template-columns:minmax(0,1fr);max-width:16.5rem}
 @media (max-width:520px){.previews{grid-template-columns:1fr;max-width:26rem}.preview__img{aspect-ratio:16/9}}
 @media (prefers-reduced-motion:reduce){.preview{transition:none}}
 .follow__btn .ico{width:16px;height:16px}
