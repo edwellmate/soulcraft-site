@@ -160,7 +160,7 @@ Eyebrow: Follow along
 
 H2: The rest happens on Instagram.
 
-P: AI tools worth trying, problems facilitators bring me, and what I'm building. Short videos, no jargon. (draft, Ed to confirm)
+P: AI tools worth trying, problems facilitators bring me, and what I'm building. (Ed, 2026-12-11)
 
 Card: portrait · **@eduardo.mexaus** · Eduardo Rivas, Melbourne · button **Follow** (instagram.com/eduardo.mexaus)
 
