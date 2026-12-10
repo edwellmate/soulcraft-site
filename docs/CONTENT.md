@@ -20,28 +20,30 @@ H1 (#38, Ed 2026-12-10): **Less admin, more time holding the room.**
 
 Sub: I'm the tech guy for conscious businesses. I use software and AI to take care of the admin, things like enquiries, bookings, follow-ups and social posting, so holistic centres, studios and event hosts get their time back to focus on what they love.
 
-Primary CTA (button, scrolls to #quick-win): Book a free 30-minute chat ↓
-Secondary (a second pill, rose with ink text, beside the first): Listen to Behind The Practice ↓ (→ #podcast)
+Buttons (design pass #50, Ed 2026-12-10), one primary and two quieter:
+- Primary (scrolls to #quick-win): Book a free chat ↓
+- Rose pill: Listen to Behind The Practice ↓ (→ #podcast)
+- Outline pill: Tell me about your community platform ↓ (→ #path)
 
 House rule: never use the em dash character anywhere on the site.
 
 
 ## Free chat (`#quick-win`, anchor kept so old links and the welcome email still land here)
 
-Eyebrow: Start here
+Layout (design pass #50): two balanced columns. Left is the pitch (eyebrow, H2, intro, list, how it works, the "not sure yet" line); right is the form in its own card. Stacks on mobile, pitch first.
 
-H2: Start with a free 30-minute chat
+Eyebrow: Free · 30 minutes · online or in Melbourne
 
-Meta line: **Free** · 30 minutes · online or in Melbourne
+H2: Tell me what's eating your week.
 
-Intro: Tell me a little about your business first, so the half hour goes on your real problems: the enquiries, the bookings, the follow-ups, *the spreadsheet you're slightly embarrassed about*. If I can help, I'll send you a time. If I can't, I'll say so and point you somewhere better.
+Intro: A few questions first, so our half hour goes on your real problems: the enquiries, the bookings, the follow-ups, *the spreadsheet you're slightly embarrassed about*. If I can help, I'll send you a time. If I can't, I'll say so and point you somewhere better.
 
 You leave the chat with (list):
 - The one or two changes that would give you the most hours back.
 - What each would cost, as a fixed price, so there are no surprises.
 - An honest answer about whether you need me at all.
 
-Form (left column), label then field:
+Form (right column, own card; two fields per row when the card is wide enough), label then field:
 - Your name
 - Email
 - Phone (optional; Ed, 2026-12-10)
@@ -56,9 +58,9 @@ Form (left column), label then field:
 
 Messages: success "Thank you. I'll read this properly and reply within one working day with a time." · error "That didn't go through, email me instead at eduardo@soulcraft.me."
 
-Side column (right): **How it works after the chat.** If we go ahead, you get a fixed price before anything starts: half up front, and the second half only once it's working. Most fixes pay for themselves within three months.
+Under the list (left column, small callout): **If we go ahead:** a fixed price before anything starts, half up front, and the second half only once it's working.
 
-Card footer, full width (unchanged): "Not sure yet? Email eduardo@soulcraft.me or message me on Instagram. A message costs nothing." · @eduardo.mexaus
+Foot of the left column: "Not sure yet? Email eduardo@soulcraft.me or message me on Instagram. A message costs nothing." · @eduardo.mexaus
 
 What happens next (three steps under the card):
 1. **Chat**, Thirty minutes, free. We talk about how things really run.
@@ -72,8 +74,6 @@ Eyebrow: Kind words
 Three quotes, copied word for word from Google, attributed with the name as Google shows it.
 Link: Read all reviews on Google → (the Business Profile, never the write-a-review link)
 The write-a-review link is never on the page: it goes privately to every client at handover (Google does not allow asking only the happy ones).
-
-Card footer, full width under both columns (Ed, 2026-10-05): "Not sure yet? Email eduardo@soulcraft.me or message me on Instagram. A message costs nothing." · @eduardo.mexaus
 
 ## About (`#about`)
 
@@ -98,17 +98,24 @@ Eyebrow: Consulting services
 H2: What I can help with
 Intro: Plain-language help with the admin behind your business. Fixed prices, no jargon, nothing you don't need.
 
-**Enquiries that don't go cold** (catalogue B1, B2)
-Questions arriving on Instagram, email, the website and WhatsApp, all landing in one place with a quick reply and a next step. For the questions you answer ten times a day (prices, what to bring, parking), an AI assistant that answers from information you've approved and hands anything unusual to you.
+Card shape (design pass #50): the client's problem in their words first (italic quote), then the service name (kept for search), one short fix, then the gain line.
 
-**Fewer no-shows, more people coming back** (Q2, B4)
-Reminders, a card on file and your cancellation policy switched on in the booking tool you already have. Then a thank-you, a review request and a next-step offer after someone's first visit, sent for you.
-
-**Less time on the paperwork** (Q3, Q1)
-Notes, quotes and follow-up emails that write themselves after a meeting. And a look at what you pay for each month: what to cancel, and what you already own but don't use.
-
-**Someone to call**
-When something breaks, or you want a small change, you message me and it gets done. A few hours a month, no tickets, no tech-speak. We agree the details once we've met.
+1. Quote: "Enquiries come in on Instagram, email and WhatsApp, and some go cold." (catalogue B1, B2)
+   **Enquiries that don't go cold**
+   Everything lands in one inbox with a quick reply and a next step. An AI assistant answers the everyday questions (prices, parking, what to bring) from what you've approved, and passes anything unusual to you.
+   Gain: About 2 to 4 hours back a week
+2. Quote: "People book, then don't show up, or never come back." (Q2, B4)
+   **Fewer no-shows, more return visits**
+   Reminders, a card on file and your cancellation policy, switched on in the booking tool you already have. Then a thank-you and a next step after someone's first visit, sent for you.
+   Gain: Fewer empty spots
+3. Quote: "Every meeting ends with an hour of notes, quotes and emails." (Q3, Q1)
+   **Less time on the paperwork**
+   Notes, quotes and follow-ups that draft themselves. Plus a look at what you pay for each month: what to cancel, and what you already own but don't use.
+   Gain: About 2 to 3 hours back a week
+4. Quote: "Something broke, and you don't know who to call."
+   **Someone to call**
+   Message me and it gets done. A few hours a month, no tickets, no tech-speak. We agree the details once we've met.
+   Gain: One person who knows your setup
 
 Tools line (#36, small and muted, under the cards) (confirmed by Ed 2026-12-10): I work with what you already have: Squarespace, Wix, WordPress, Stripe, Xero, Google Workspace, Microsoft 365, Canva, Notion, Zapier, Make, Mailchimp, Sender, Claude and ChatGPT.
 

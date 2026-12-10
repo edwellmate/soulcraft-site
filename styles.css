@@ -325,8 +325,9 @@ html{scroll-padding-top:72px}
 @media (min-width:860px){.footer__grid{grid-template-columns:1fr 1.05fr 1.25fr 1.15fr;gap:2rem 2.5rem}}
 
 /* ---------- v2: free chat form, services foot, reviews (Ed, 2026-12-10) ---------- */
-.chat-form{display:grid;gap:1rem;margin-top:1.5rem}
-@media (min-width:620px){.chat-form{grid-template-columns:1fr 1fr}.chat-form__row--full{grid-column:1 / -1}}
+.chat-form{display:grid;gap:1rem}
+.chat__card{container-type:inline-size}
+@container (min-width:460px){.chat-form{grid-template-columns:1fr 1fr}.chat-form__row--full{grid-column:1 / -1}}
 .chat-form__row{display:flex;flex-direction:column;gap:.35rem}
 .chat-form label{font-weight:500;font-size:.95rem}
 .chat-form input,.chat-form select,.chat-form textarea{
@@ -349,3 +350,22 @@ html{scroll-padding-top:72px}
 .prose{max-width:42rem}
 .prose h2{font-size:1.35rem;margin:2rem 0 .5rem}
 .chat-form[hidden]{display:none}
+
+/* ---------- v2.1 design pass (Ed, 2026-12-10) ---------- */
+.hero__actions{flex-wrap:wrap}
+.chat{display:grid;gap:2rem;align-items:start}
+@media (min-width:960px){.chat{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:3.5rem}.chat__pitch{position:sticky;top:96px}}
+.chat__pitch h2{margin:.25rem 0 1rem}
+.chat__intro{font-size:1.125rem;max-width:34rem}
+.chat__list{list-style:none;padding:0;margin:0 0 1.25rem;display:grid;gap:.6rem}
+.chat__list li{position:relative;padding-left:1.9rem}
+.chat__list li::before{content:"";position:absolute;left:0;top:.3em;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--euc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23FBF8F3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/80% no-repeat}
+.chat__how{padding:1rem 1.25rem;border-left:3px solid var(--rose);background:var(--white);border-radius:0 10px 10px 0;margin:0 0 1.5rem}
+.chat__alt{padding-top:1.25rem;border-top:1px solid var(--hair)}
+.chat__alt p{margin:0 0 .5rem}
+.chat__card{padding:clamp(1.25rem,3vw,2rem)}
+.service{gap:.6rem}
+.service__pain{font-family:var(--display);font-style:italic;font-variation-settings:"opsz" 72;font-size:1.2rem;line-height:1.35;color:var(--euc-deep)!important}
+.service h3{font-size:1.05rem}
+.service__gain{margin-top:auto!important;padding-top:.5rem;font-size:.85rem;font-weight:600;letter-spacing:.04em;color:var(--euc-deep)!important}
+.service__gain::before{content:"→ "}
