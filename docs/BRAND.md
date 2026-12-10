@@ -1,10 +1,6 @@
-# Soulcraft brand, v1 ("Eucalyptus & dusty rose")
+# Soulcraft brand, v2 ("Calm")
 
-Chosen by Ed 2026-10-03 from brand board III. Soulcraft is a **sibling of Wellmate**: same family (teal anchor, warm light ground, a rose accent) but cooler, dustier and a shade toward dusk, so the two sites feel related without being the same.
-- **Wellmate / Behind The Practice**: teal `#006D77`, salmon `#E9967A`, sage `#D5ECDF`, cream `#F5F1ED`; Fraunces + Inter; pill buttons; animated rings.
-- **Path Collective**: canvas `#F7F0E6`, yellow `#F0B853`, teal `#75A096`, terra `#DE866D`; Sora + Nunito Sans.
-
-Soulcraft: eucalyptus green-teal, a deep night-blue for dark sections, dusty rose for warmth, pebble and bone for the light grounds. Calm, grounded, supportive, never brown, never tech-bro.
+Chosen by Ed on 2026-12-10 (issue #57) from three mocks (A Calm, B Fiesta, C Eucalyptus). v1 "Eucalyptus & dusty rose" (Literata serif on bone, rounded cards, uppercase eyebrows) read as the generic AI-built look, so v2 follows Apple's restraint: white and soft grey grounds, the system font, one eucalyptus accent kept from v1 so the family tie to Wellmate survives. Built with the `frontend-design` and `apple-design` skills.
 
 ## 1. Colour tokens
 
@@ -12,51 +8,47 @@ Define exactly these in `:root`; use nothing else (tints via `color-mix()` are f
 
 ```css
 :root{
-  --euc:        #4E7D7A;  /* primary: CTAs, links, eyebrow rule */
-  --euc-deep:   #3C6361;  /* hover / pressed */
-  --night:      #343A56;  /* dark sections (stance, podcast) */
-  --night-deep: #282D45;  /* footer, dark gradients */
-  --rose:       #D4A09A;  /* accent: badge, highlights, eyebrow on dark */
-  --rose-deep:  #B9807A;  /* rose text on light if contrast needs it */
-  --pebble:     #DCD3C0;  /* alternate section bg, cards on bone */
-  --sand:       #E9E1D2;  /* lighter alternate, form fields */
-  --bone:       #F4EEE6;  /* page background */
-  --white:      #FBF8F3;  /* card surface on pebble/sand */
-  --ink:        #27312F;  /* headings, body on light */
-  --stone:      #5E6866;  /* muted text, captions */
-  --hair:       rgba(39,49,47,.12); /* hairlines */
-  --on-dark:    #F4EEE6;  /* text on night/euc */
-  --on-dark-muted: rgba(244,238,230,.72);
+  --white:      #FFFFFF;  /* page ground */
+  --tile:       #F5F5F7;  /* alternate sections, tiles, form fields */
+  --ink:        #1D1D1F;  /* headings, body */
+  --muted:      #6E6E73;  /* secondary text */
+  --hair:       #D2D2D7;  /* hairlines, chip borders */
+  --accent:     #2C6A64;  /* eucalyptus: links, kickers, buttons */
+  --accent-hover:#245752;
+  --accent-soft:#E3EEEC;  /* focus halo, badge fill */
+  --night:      #1D1D1F;  /* the one dark tile, dark sections on thanks.html */
+  --on-dark:    #F5F5F7;
+  --on-dark-muted:#A1A1A6;
+  --accent-on-dark:#8FD3C9;
+  --photo:      #E8E2D2;  /* matches the portrait's own backdrop exactly */
 }
 ```
 
-Section rhythm (top to bottom): bone → night → sand → bone → white → pebble → night → bone → white → sand → night-deep (footer). Never two dark sections adjacent.
+Section rhythm: hero white, services white, chat grey, podcast white, Path grey, join white, footer grey. One dark surface only: the first service tile.
 
-Contrast pairs that must pass AA (verify with `tools/contrast.mjs`): ink/bone, ink/sand, ink/pebble, ink/white, stone/bone (≥ 4.5), euc/bone (body-size links, if it fails use `--euc-deep`), on-dark/night, on-dark/euc, rose/night (headings and eyebrows ≥ 3; body on night stays on-dark), bone/euc (button text), white/euc-deep. Rose is never body text on a light ground.
-
-Dark mode: not required for v1. Set `color-scheme: light`.
+Contrast pairs are listed and checked in `tools/contrast.mjs` (all AA). Muted text is never placed on `--photo`.
 
 ## 2. Typography
 
-- Display: **Literata** (Google Fonts, opsz axis; weights 400 + 500, italic 400 + 500). Headlines, pull quotes, the price, the wordmark.
-- Body/UI: **Karla** (400, 500, 600). Everything else, including nav and buttons.
-- One `<link>` with `display=swap`; declare `--display: "Literata", Georgia, serif; --body: "Karla", system-ui, sans-serif;`.
-- Scale (fluid with `clamp()`): h1 `clamp(2.2rem, 5.5vw, 3.5rem)` line-height 1.1, weight 500 · h2 `clamp(1.7rem, 3.6vw, 2.4rem)` weight 500 · h3 1.2rem Karla 600 · body 1.0625rem / 1.6 · small 0.875rem.
-- `.eyebrow`: Karla 600, 0.75rem, uppercase, letter-spacing 0.12em, colour euc on light / rose on dark, with a 22 px rule before it (same device as Wellmate's, it's a family trait).
-- Italic Literata for one emphasised phrase per section at most (it echoes the wordmark).
+- One family: the **system font** (`-apple-system`, SF Pro on Apple devices, Segoe UI on Windows). No webfont download; it ships optical sizing and is the fastest option.
+- Tracking is size-specific: h1 `-0.035em`, h2 `-0.03em`, h3 `-0.015em`, body near 0.
+- Scale: h1 `clamp(2.6rem, 6.4vw, 4.75rem)` / 1.04 / 700 · h2 `clamp(2rem, 4.6vw, 3.25rem)` / 1.06 / 700 · h3 1.3125rem / 600 · body 1.0625rem / 1.5 · section intros `clamp(1.125rem, 1.8vw, 1.3125rem)` in muted.
+- `.eyebrow` is a short kicker: sentence case, 1.0625rem, 600, accent colour. No uppercase, no rule before it, no middle dots.
+- No italic accents inside headlines or sentences. No arrows after link or button text.
+- The wordmark keeps its Literata roman + italic form (section 5); it is an outlined SVG, so it needs no webfont.
 
 ## 3. Shape, surface, motion
 
-- Buttons: **pill** (`border-radius: 999px`), solid euc with bone text; hover euc-deep + `translateY(-2px)`; focus ring 3 px rose at 2 px offset. Secondary: 1.5 px ink outline, transparent fill. Rose variant (`.btn--rose`, rose fill, ink text, 5.9:1) for the hero's second call to action only. (Pills are the family trait shared with Wellmate; keep them.)
-- Cards: 14 px radius, `--white` on pebble/sand or `--sand` on bone, 1 px `--hair` border, shadow no heavier than `0 1px 0 var(--hair)`.
-- Inputs: 10 px radius, sand fill, hair border, euc focus ring.
-- Texture: none, this palette wants clean, soft surfaces. No grain, no gradients except a very subtle night → night-deep on the footer.
-- Motion: the hero decoration (§6) may drift/breathe (scale 1 → 1.03, 10 s, ease-in-out, infinite); static under `prefers-reduced-motion: reduce`. Nothing else animates except hover transitions ≤ 200 ms.
+- Buttons: pill, solid accent with white text, 500 weight; hover `--accent-hover`; press `scale(.97)`. Secondary: grey `--tile` fill. Small variant in the nav.
+- Tiles and cards: `--tile` on white or white on grey, radius 28 px (large) or 18 px (the three hats), no border, no shadow. Services are a bento grid (4+2, 3+3 columns of 6), the first tile dark.
+- Inputs: 12 px radius, grey fill, no border; on focus white fill, accent border and a 4 px `--accent-soft` halo.
+- Nav: translucent white layer with `backdrop-filter: saturate(180%) blur(20px)`, content scrolls under it; no bottom border.
+- Motion: only in answer to a person (hover scale 1.015 on the hats, press scale on buttons), spring easing `cubic-bezier(.2,.8,.2,1)`. Nothing moves on its own. All off under `prefers-reduced-motion`.
 
 ## 4. Icons
 
 - One set, outline, 1.75 px stroke, round caps and joins, 24 px grid, `currentColor`. Base on Lucide (MIT), hand-adjusted to feel drawn. Inline `<svg aria-hidden="true">` with a visible text label, never icon-only controls.
-- Service card icons: sparkles or wand (AI assistants), layers (right-size), shield-check or hand-heart (Tech Care), book-open (AI learning). Step numbers in How-it-works are Literata numerals in euc, not icons.
+- The chat list uses an outline check-circle in accent. Numbers only for real sequences.
 - Social: Spotify, Apple Podcasts, YouTube, Instagram, port the paths from wellmate.me, recolour via `currentColor`.
 
 ## 5. Logo, wordmark only (chosen: "roman + italic halves")
@@ -66,13 +58,13 @@ Dark mode: not required for v1. Set `color-scheme: light`.
 - **Exact settings, measured from the shipped asset on 2026-10-05 and used to regenerate it:** Literata variable, **weight 400**, **opsz 36**, tracking **-0.02em**. (This paragraph previously said 500 and -0.01em; the asset never matched that, so the asset won.) Regenerate with `fontkit`: lay out `Soul` in the roman and `Craft` in the italic, advance by `xAdvance + (-0.02 x unitsPerEm)` between glyphs, union the glyph paths, and wrap in `<g transform="scale(1,-1)">` with `viewBox="0 -maxY width height"` taken from the real ink box. Resulting ratio 4.262:1.
 - The wordmark also exists as `assets/logo-email.png` and `assets/logo-email-on-dark.png` (both **exactly 680x168**, the wordmark fitted inside with padding). Keep that canvas size: emails already in inboxes hardcode `width="150" height="37"` and `width="116" height="29"`, so changing the aspect ratio would squash the logo in mail already sent.
 - **Favicon / app icon** (a wordmark does not read at 16 px): a rounded square (radius 22%) filled euc, with a single Literata italic lowercase **s** in bone centred, optically sized to ~62% of the tile. `assets/favicon.svg`, `assets/apple-touch-icon.png` (180 px), and `assets/og.png` (1200×630: wordmark large on bone, tagline in Karla beneath, a rose rule between them, the favicon tile small in a corner).
-- Nav uses the wordmark at ~24 px cap height; footer the on-dark version.
+- Nav uses the wordmark at 26 px height, footer at 22 px; both the ink version on light grounds (v2). `logo-on-dark.svg` stays for the emails.
 
 ## 6. Imagery & decoration
 
 - Only the portrait (`assets/portrait.jpg`) and the Path Collective logo. No stock photos, no illustrations of robots/circuits/laptops.
-- Hero decoration: three soft concentric arcs in euc at 25–40 % opacity, offset to the right, with a small rose dot, a quiet cousin of Wellmate's rings. Hidden < 860 px.
-- Portrait treatment: 14 px radius, 1 px hair border, optional rose offset frame (4 px, translated 8 px/8 px) behind it.
+- Portrait treatment (v2): set inside the hero panel on `--photo`, which matches its own backdrop, so the cut-out reads as one surface. No arcs, no frames.
+- Real photos of Ed's sessions and events are the next upgrade; they go in the hero panel or a full-width band, never stock.
 
 ## 7. Voice (for layout decisions; copy is fixed in CONTENT.md)
 

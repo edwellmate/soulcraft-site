@@ -10,13 +10,15 @@ Contact email for v1: `eduardo@soulcraft.me` · Instagram: `https://www.instagra
 
 ## Nav
 
-About · Consulting · Podcast · Path Collective (no button in the header)
+About · Consulting · Podcast · Path Collective, then a small button **Book a free chat** (to #quick-win). Calm redesign, #57, Ed 2026-12-10.
 
 ## Opening section: About first (`#top`, also `#about`; design pass #50, Ed 2026-12-10)
 
 Ed's call: the page opens with who he is and his three hats, then each hat has its own section. The consulting promise moves to the consulting section's H2.
 
-Eyebrow: Soulcraft · Eduardo Rivas, Melbourne
+Line above the H1: Eduardo Rivas, Melbourne
+
+Under the H1 (Calm redesign, #57): the two story paragraphs beside the portrait in one panel. No buttons in the hero (Ed, 2026-12-10): the opening is a hub for all three hats, and the nav button carries the chat.
 
 H1: **I'm Eduardo. I build for the people who hold the room.**
 
@@ -27,13 +29,15 @@ P2: You might know me from the interviews: I sit down with facilitators, studio 
 Portrait right (laptop), small above the text (phone).
 
 Three hats, three columns under the text (the old About list, same words), each card a link to its section. All three cards light; Soulcraft gets a thin teal top edge (Ed found the full green card too heavy, 2026-12-10):
-1. **Soulcraft**, *founder*. Where I put 15 years in tech, consulting and product at the service of this world. → What I help with ↓ (#services)
-2. **Behind The Practice**, *host*. The podcast where facilitators are heard for the depth of their work. → Listen ↓ (#podcast)
-3. **Path Collective**, *co-founder*. A community platform for dance, movement, sober parties, art and music. The soft launch is running. → About Path Collective ↓ (#path)
+1. **Soulcraft**, *Founder*. Where I put 15 years in tech, consulting and product at the service of this world. Link: What I help with (#services)
+2. **Behind The Practice**, *Host*. The podcast where facilitators are heard for the depth of their work. Link: Listen (#podcast)
+3. **Path Collective**, *Co-founder*. A community platform for dance, movement, sober parties, art and music. The soft launch is running. Link: About Path Collective (#path)
 
 Closing line: Different hats, different channels, different tools. *One purpose: to serve.* + Instagram pill @eduardo.mexaus
 
-Retired 2026-12-10: the H1 "Less admin, more time holding the room." (now the consulting H2), the hero buttons, and the separate About section.
+Retired 2026-12-10: the H1 "Less admin, more time holding the room." (now the consulting H2) and the separate About section. The hero buttons stay out; the nav button is the one call to action at the top (#57).
+
+Calm redesign (#57, Ed 2026-12-10): no arrows (→ ↓) after link or button text, and no middle dots in visible labels; both read as generated-site tells.
 
 House rule: never use the em dash character anywhere on the site.
 
@@ -42,7 +46,7 @@ House rule: never use the em dash character anywhere on the site.
 
 Layout (design pass #50): two balanced columns. Left is the pitch (eyebrow, H2, short intro, the three things you leave with, the "rather just talk" line); right is the form in its own card. Stacks on mobile, pitch first.
 
-Eyebrow: Free · 30 minutes · online or in Melbourne
+Eyebrow: Free, 30 minutes, online or in Melbourne
 
 H2: Tell me what's eating your week.
 
@@ -77,7 +81,7 @@ Retired 2026-12-10: the bullet list version, the "If we go ahead" payment-terms 
 Sits under the chat section. Stays `hidden` until the Business Profile has three reviews (Ed, 2026-12-10).
 Eyebrow: Kind words
 Three quotes, copied word for word from Google, attributed with the name as Google shows it.
-Link: Read all reviews on Google → https://search.google.com/local/reviews?placeid=ChIJGYRVP-PBVmIRlV4h1CTqeG0 (the cid Maps link opens an empty card for this service-area profile) (the Business Profile, never the write-a-review link)
+Link: Read all reviews on Google, https://search.google.com/local/reviews?placeid=ChIJGYRVP-PBVmIRlV4h1CTqeG0 (the cid Maps link opens an empty card for this service-area profile) (the Business Profile, never the write-a-review link)
 The write-a-review link is never on the page: it goes privately to every client at handover (Google does not allow asking only the happy ones).
 
 ## Consulting services (`#services`)
@@ -105,7 +109,7 @@ Card shape (design pass #50): the client's problem in their words first (italic 
    Message me and it gets done. A few hours a month, no tickets, no tech-speak. We agree the details once we've met.
    Gain: One person who knows your setup
 
-After the four cards: button **Book a free chat ↓** (rose, to #quick-win).
+After the four tiles and the tools and trust lines: button **Book a free chat** (to #quick-win).
 
 Tools line (#36, small and muted, under the cards) (confirmed by Ed 2026-12-10): I work with what you already have: Squarespace, Wix, WordPress, Stripe, Xero, Google Workspace, Microsoft 365, Canva, Notion, Zapier, Make, Mailchimp, Sender, Claude and ChatGPT.
 
@@ -132,33 +136,35 @@ If you hold space and care about co-creation, there's a seat here for you.
 - You've got stories worth telling: of challenge, of inspiration, of what the work has taught you.
 - You want to be heard for the depth of the practice, not your posting schedule.
 - You're up for an honest, unhurried conversation. No script, no selling.
-Button: Be a guest (mailto, subject "Behind The Practice") · link: or message me on Instagram
+Button: Message me on Instagram (ig.me/m/eduardo.mexaus, opens a DM). No email here, to keep spam down (Ed, 2026-12-11); guests reach Ed on his own account, not @wellmate.me.
 (Dropped 2026-12-10: "You do work that's hard to compress into a clip".)
 
 ## Path Collective (`#path`)
 
 Eyebrow: Path Collective
 
-H2: I co-founded Path Collective.
+H2: I built Path Collective.
 
 P: A community platform where people discover and book trusted holistic wellness: events, retreats and facilitators, and the dance, movement, sober parties, art and music that bring people together. Facilitators are found for the depth of their work rather than the size of their following.
 
 Badge: Soft launch running
 Phase line (Ed, 2026-12-10: no waitlist, invite people into the soft launch, not only members): The soft launch is running now, and we're inviting heart-led facilitators and members to join it. It's not only for members: facilitators, hosts and organisers are part of it from day one.
 
-Link: Join the soft launch → (pathcollective.com)
+Button: Join the soft launch (pathcollective.com)
 
-## Stay in touch (`#join`)
+## Follow along (`#follow`, replaced the email signup `#join`, Ed 2026-12-11)
 
-Eyebrow: Stay close to the work
+Why: no signups yet and no regular email to send; the audience is built on Instagram first. Email comes back later as a specific free guide once posting has a rhythm. Sender, the podcast list and the welcome email stay as they are; `welcome.html` stays reachable.
 
-H2: One email now and then
+Eyebrow: Follow along
 
-P: New episodes, the occasional quick win worth sharing, and what's new across Soulcraft and Path Collective. No noise.
+H2: The rest happens on Instagram.
 
-Input placeholder: you@example.com · Button: Join
-Note under form: Unsubscribe anytime.
-On success the page goes to `welcome.html` (the thank-you page below); Sender sends the welcome email. Messages: already "You're already on the list." · error "That didn't go through, email me instead at eduardo@soulcraft.me."
+P: AI tools worth trying, problems facilitators bring me, and what I'm building. Short videos, no jargon. (draft, Ed to confirm)
+
+Card: portrait · **@eduardo.mexaus** · Eduardo Rivas, Melbourne · button **Follow** (instagram.com/eduardo.mexaus)
+
+Under the card: Also on · TikTok (tiktok.com/@eduardo.mexaus) · Path Collective (path.click/eduardo, Ed's Path profile). No Facebook (Ed). No personal YouTube until it has videos (Shorts planned from January 2027).
 
 ## Welcome page (`welcome.html`, shown after signing up)
 
@@ -166,7 +172,7 @@ Eyebrow: You're in
 H1: **Thank you. That's all it takes.**
 Lede: One email now and then, never more than that. New episodes of Behind The Practice, the occasional quick win worth sharing, and what's new across Soulcraft and Path Collective.
 P: A short welcome is on its way to your inbox. If it isn't there in a few minutes, check the spam folder once, then write to me and I'll sort it.
-Card "While you're here": Listen to the latest episode → (#podcast) · Book a free 30-minute chat → (#quick-win), small line under it: "Half an hour on how you actually run things, and where your hours are going." (v2, no price) · Meet Path Collective → (#path), small line: the same Path sentence as the welcome email (2026-12-10)
+Card "While you're here": Listen to the latest episode (#podcast) · Book a free 30-minute chat (#quick-win), small line under it: "Half an hour on how you actually run things, and where your hours are going." (v2, no price) · Meet Path Collective (#path), small line: the same Path sentence as the welcome email (2026-12-10)
 Then the "Something to listen to" block from thanks.html, eyebrow "Start here".
 
 ## Welcome email (sent by Sender when someone joins the list)
@@ -183,12 +189,12 @@ Footer: "You are getting this because you signed up at soulcraft.me. Unsubscribe
 
 ## Footer
 
-Column Consulting · Soulcraft: Book a free chat · Consulting
-Column Podcast: Spotify · Apple Podcasts · YouTube
+Column Soulcraft: Book a free chat · Consulting
+Column Behind The Practice: Spotify · Apple Podcasts · YouTube
 Column Path Collective: logo · "A community platform for heart-led events. Soft launch running." (replaced "The holistic wellness directory for Australia", audit 2026-12-10) · pathcollective.com · @pathcollective.official
 Column Contact: eduardo@soulcraft.me · Melbourne, Australia
 
-Legal: © 2026 Eduardo Rivas · soulcraft.me · Privacy (→ privacy.html, v2, #37)
+Legal: © 2026 Eduardo Rivas, soulcraft.me. Privacy (privacy.html, v2, #37)
 
 ## Meta
 

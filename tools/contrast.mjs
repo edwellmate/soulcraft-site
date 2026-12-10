@@ -1,4 +1,4 @@
-// WCAG 2.1 contrast check for the Soulcraft token pairs (BRAND.md §1).
+// WCAG 2.1 contrast check for the Soulcraft v2 "Calm" token pairs (BRAND.md §1).
 // Usage: node tools/contrast.mjs   (prints a table, exits 1 if any pair fails)
 import { readFileSync } from "node:fs";
 
@@ -32,31 +32,19 @@ function ratio(fgName, bgName) {
 
 // [text token, background token, minimum, where it is used]
 const pairs = [
-  ["ink", "bone", 4.5, "body on page"],
-  ["ink", "sand", 4.5, "body on sand cards / #quick-win / #join"],
-  ["ink", "pebble", 4.5, "body on #how"],
-  ["ink", "white", 4.5, "body on white cards / #work / #path"],
-  ["stone", "bone", 4.5, "muted text on bone"],
-  ["stone", "sand", 4.5, "muted text on sand"],
-  ["stone", "pebble", 4.5, "muted text on pebble"],
-  ["stone", "white", 4.5, "muted text on white"],
-  ["euc-deep", "bone", 4.5, "links + eyebrow on bone"],
-  ["euc-deep", "sand", 4.5, "links + eyebrow on sand"],
-  ["euc-deep", "white", 4.5, "links + eyebrow on white"],
-  ["euc-deep", "pebble", 4.5, "links + eyebrow on pebble"],
-  ["euc", "bone", 3, "step numerals / icons (≥ 24 px) on bone"],
-  ["euc", "pebble", 3, "step numerals / icons (≥ 24 px) on pebble"],
-  ["on-dark", "night", 4.5, "body on #why / #podcast"],
-  ["on-dark-muted", "night", 4.5, "muted body on night"],
-  ["on-dark", "night-deep", 4.5, "footer text"],
-  ["on-dark-muted", "night-deep", 4.5, "footer muted text"],
-  ["on-dark", "euc-deep", 4.5, "text on euc-deep surfaces (buttons)"],
-  ["on-dark", "euc", 3, "large text / icons on euc (no body text sits on plain euc)"],
-  ["rose", "night", 3, "eyebrow / headings on night"],
-  ["rose", "night-deep", 3, "eyebrow / headings on footer"],
-  ["bone", "euc-deep", 4.5, "primary button text"],
-  ["white", "euc-deep", 4.5, "button text on euc-deep"],
-  ["ink", "rose", 4.5, "badge text on rose"],
+  ["ink", "white", 4.5, "body on white sections"],
+  ["ink", "tile", 4.5, "body on grey sections and tiles"],
+  ["ink", "photo", 4.5, "story text on the portrait panel"],
+  ["muted", "white", 4.5, "secondary text on white"],
+  ["muted", "tile", 4.5, "secondary text on grey"],
+  ["accent", "white", 4.5, "links, kickers, gains on white"],
+  ["accent", "tile", 4.5, "links, kickers, gains on grey"],
+  ["accent", "accent-soft", 4.5, "badge text"],
+  ["white", "accent", 4.5, "button text"],
+  ["white", "accent-hover", 4.5, "button text on hover"],
+  ["on-dark", "night", 4.5, "body on the dark tile"],
+  ["on-dark-muted", "night", 4.5, "secondary text on the dark tile"],
+  ["accent-on-dark", "night", 4.5, "gain line on the dark tile"],
 ];
 
 let failed = false;
