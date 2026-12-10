@@ -57,7 +57,7 @@ You leave the chat with (numbered list in the left column, under the intro; Ed 2
 2. **A fixed price.** What each would cost, before anything starts. No surprises.
 3. **An honest answer.** Whether you need me at all. *Sometimes you don't.*
 
-Under the list, small: Rather just talk? Email eduardo@soulcraft.me or message me on Instagram. · @eduardo.mexaus
+Under the list, small: Rather just talk? Message me on Instagram. Then the @eduardo.mexaus icon link to ig.me/m/eduardo.mexaus (opens a DM). No email here (Ed, 2026-12-11, spam).
 
 Form (right column, own card; two fields per row when the card is wide enough), label then field. Required unless marked (Ed, 2026-12-10: mobile and website or Instagram are musts, one full-name field):
 - Full name
@@ -129,7 +129,7 @@ Intro: Conversations with the facilitators and community builders who quietly se
 
 Pull quote: You don't need followers or likes. *You need a stage, and the one person who needed to hear it.*
 
-Layout (design pass #50, 2026-12-10): two columns. Left: one YouTube player (the Behind The Practice playlist, full episodes only), then "Also on" chips (Spotify · Apple Podcasts · YouTube). Right: the pull quote, then the guest card. Replaces three side-by-side embeds of uneven heights.
+Layout (design pass #50, 2026-12-10): two columns. Left: one YouTube player (the Behind The Practice playlist, full episodes only), then "Also on" chips (Spotify · Apple Podcasts · YouTube). Right: the pull quote, then the guest card. Replaces three side-by-side embeds of uneven heights. Opens on Caro: Walter comes out of the playlist and off YouTube: his was the only episode recorded online, every other one is in person, and the show is shown as in person (Ed, 2026-12-11).
 
 Be a guest card, H3: Come on the show
 If you hold space and care about co-creation, there's a seat here for you.
@@ -164,7 +164,7 @@ P: AI tools worth trying, problems facilitators bring me, and what I'm building.
 
 Card: portrait · **@eduardo.mexaus** · Eduardo Rivas, Melbourne · button **Follow** (instagram.com/eduardo.mexaus)
 
-Under the card: Also on · TikTok (tiktok.com/@eduardo.mexaus) · Path Collective (path.click/eduardo, Ed's Path profile). No Facebook (Ed). No personal YouTube until it has videos (Shorts planned from January 2027).
+Under the card: Also on · TikTok (tiktok.com/@eduardo.mexaus) · Path Collective (path.click/eduardo, Ed's Path profile). No Facebook (Ed). No personal YouTube until it has videos (Shorts planned from January 2027). LinkedIn (linkedin.com/in/rivased): "Eduardo Rivas on LinkedIn", line "Connect for work: consulting, Path Collective and the podcast." (Ed, 2026-12-11). The also-on links show as link-preview cards (photo, title, one line, domain). Path card line, from Ed's own Path bio: "The tech guy for conscious businesses, and host of Behind the Practice."
 
 ## Welcome page (`welcome.html`, shown after signing up)
 
@@ -268,3 +268,9 @@ Intro: Free, and you can do each one this week with tools you already have. The 
 3. **Your own answers → an enquiry helper**, Paste your last twenty email replies to new enquiries. Ask the assistant to draft answers to the next ones using only those. You stay the voice; it saves the typing.
 
 Form lead: **Want the next ones, and first word on the sessions?** · Button: Keep me posted (source `ai-learning`)
+
+## Email signup back (`#join`, Ed 2026-12-11)
+Ed brought the mailing list back, under Follow along (both stay). Copy as before: eyebrow "Stay close to the work", H2 "One email now and then.", the same paragraph, Join button and consent line. Same form, same Sender welcome flow.
+
+## No email address on the site (Ed, 2026-12-11)
+Ed's address is off every page: footer Contact is Melbourne, Instagram, TikTok, LinkedIn; JSON-LD has no email; privacy, welcome and thanks pages point to an Instagram DM (ig.me/m/eduardo.mexaus), privacy also to LinkedIn. Podcast player: YouTube, Spotify and Apple Podcasts tabs in one player area (YouTube first; the others load only when picked).

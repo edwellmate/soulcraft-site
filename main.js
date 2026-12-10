@@ -4,12 +4,12 @@ var FORM_ENDPOINT = "https://opa4vcnq7gnw4dudy2lbhn6rf40tfdfr.lambda-url.ap-sout
 (function () {
   "use strict";
 
-  var MAILTO = "mailto:eduardo@soulcraft.me";
+  var DM = "https://ig.me/m/eduardo.mexaus";   // no email address on the site (Ed, 2026-12-11)
 
   /* ---- email form: #sc-signup (join); success goes to welcome.html (REQUIREMENTS §6) ---- */
   var MSG_OK = "You\u2019re in. Talk soon.";
   var MSG_ALREADY = "You\u2019re already on the list.";
-  var MSG_ERR = "That didn\u2019t go through. Email me instead at ";
+  var MSG_ERR = "That didn\u2019t go through. Message me on Instagram instead: ";
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
   function setMsg(el, text, isErr) {
@@ -17,8 +17,10 @@ var FORM_ENDPOINT = "https://opa4vcnq7gnw4dudy2lbhn6rf40tfdfr.lambda-url.ap-sout
     el.textContent = text;
     if (isErr) {
       var a = document.createElement("a");
-      a.href = MAILTO;
-      a.textContent = "eduardo@soulcraft.me";
+      a.href = DM;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = "@eduardo.mexaus";
       el.appendChild(a);
       el.appendChild(document.createTextNode("."));
     }
@@ -43,8 +45,7 @@ var FORM_ENDPOINT = "https://opa4vcnq7gnw4dudy2lbhn6rf40tfdfr.lambda-url.ap-sout
       return;
     }
     if (!FORM_ENDPOINT) {
-      window.location.href = MAILTO + "?subject=" + encodeURIComponent("Keep me posted") +
-        "&body=" + encodeURIComponent("Please add " + email + " to the list (" + source + ").");
+      window.location.href = DM;
       return;
     }
     button.disabled = true;
@@ -108,8 +109,7 @@ var FORM_ENDPOINT = "https://opa4vcnq7gnw4dudy2lbhn6rf40tfdfr.lambda-url.ap-sout
       }
       delete data.website;
       if (!FORM_ENDPOINT) {
-        window.location.href = MAILTO + "?subject=" + encodeURIComponent("Free 30-minute chat") +
-          "&body=" + encodeURIComponent(Object.keys(data).map(function (key) { return key + ": " + data[key]; }).join("\n"));
+        window.location.href = DM;
         return;
       }
       data.source = "chat-request";
@@ -186,6 +186,33 @@ var FORM_ENDPOINT = "https://opa4vcnq7gnw4dudy2lbhn6rf40tfdfr.lambda-url.ap-sout
         toggle.setAttribute("aria-expanded", "false");
         toggle.focus();
       }
+    });
+  }
+})();
+
+/* Podcast tabs: one player area, YouTube by default. Spotify and Apple load only when picked. */
+(function () {
+  var tabs = document.querySelectorAll(".tabs .tab");
+  if (!tabs.length) return;
+  function pick(t, focus) {
+    for (var i = 0; i < tabs.length; i++) {
+      var on = tabs[i] === t, panel = document.getElementById(tabs[i].getAttribute("aria-controls"));
+      tabs[i].setAttribute("aria-selected", on ? "true" : "false");
+      tabs[i].tabIndex = on ? 0 : -1;
+      panel.hidden = !on;
+      if (on) {
+        var f = panel.querySelector("iframe[data-tab-src]");
+        if (f && !f.getAttribute("src")) f.setAttribute("src", f.getAttribute("data-tab-src"));
+      }
+    }
+    if (focus) t.focus();
+  }
+  for (var i = 0; i < tabs.length; i++) {
+    tabs[i].addEventListener("click", function () { pick(this); });
+    tabs[i].addEventListener("keydown", function (e) {
+      var k = Array.prototype.indexOf.call(tabs, this), n = tabs.length;
+      if (e.key === "ArrowRight") { e.preventDefault(); pick(tabs[(k + 1) % n], true); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); pick(tabs[(k + n - 1) % n], true); }
     });
   }
 })();
