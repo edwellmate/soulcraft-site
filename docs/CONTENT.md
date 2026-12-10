@@ -137,16 +137,16 @@ Button: Be a guest (mailto, subject "Behind The Practice") · link: or message m
 
 ## Path Collective (`#path`)
 
-Eyebrow: Also from this village
+Eyebrow: Path Collective
 
-H2: Path Collective
+H2: I co-founded Path Collective.
 
-Badge: Soft launch running, invite only
-Phase line: The soft launch is already running with our first founding facilitators and ambassadors. Access is by invitation only for now; the waitlist is how you get one. Public launch in Australia early 2027.
+P: A community platform where people discover and book trusted holistic wellness: events, retreats and facilitators, and the dance, movement, sober parties, art and music that bring people together. Facilitators are found for the depth of their work rather than the size of their following.
 
-P: Soulcraft is where I help you with your tools. Path Collective is where people find you: a curated platform to discover and book trusted wellness events, retreats and facilitators. Our first founding facilitators and ambassadors are joining now for the soft launch; public launch in Australia early 2027.
+Badge: Soft launch running
+Phase line (Ed, 2026-12-10: no waitlist, invite people into the soft launch, not only members): The soft launch is running now, and we're inviting heart-led facilitators and members to join it. It's not only for members: facilitators, hosts and organisers are part of it from day one.
 
-Link: Join the waitlist →
+Link: Join the soft launch → (pathcollective.com)
 
 ## Stay in touch (`#join`)
 
