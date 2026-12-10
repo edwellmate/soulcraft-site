@@ -62,7 +62,7 @@ Form (right column, own card; two fields per row when the card is wide enough), 
 - Business name
 - Website or Instagram
 - What kind of business is it? (select: A studio or centre · Retreats · Events or festivals · A clinic · A solo practice · Something else)
-- What eats most of your week? (textarea)
+- What eats most of your week? (textarea; placeholder "For example: answering the same questions on Instagram, email and WhatsApp", audit 2026-12-10)
 - Which tools do you pay for each month? (one line; hint: "Booking system, email, website, anything else")
 - If you had five more hours a week, where would they go? (textarea, optional)
 - Button: Request a chat
@@ -109,7 +109,7 @@ After the four cards: button **Book a free chat ↓** (rose, to #quick-win).
 
 Tools line (#36, small and muted, under the cards) (confirmed by Ed 2026-12-10): I work with what you already have: Squarespace, Wix, WordPress, Stripe, Xero, Google Workspace, Microsoft 365, Canva, Notion, Zapier, Make, Mailchimp, Sender, Claude and ChatGPT.
 
-Data line (one sentence under the tools line): Your accounts stay in your name, client health details never go into AI, and you approve anything before it goes live.
+Data line (under the tools line, full size with a lock icon so it reads as a promise, audit 2026-12-10): Your accounts stay in your name, client health details never go into AI, and you approve anything before it goes live.
 
 (The catalogue IDs in brackets are for us, not the page. Bookings, ticketing and listings for events stay with Path Collective and are never offered here.)
 
@@ -185,7 +185,7 @@ Footer: "You are getting this because you signed up at soulcraft.me. Unsubscribe
 
 Column Consulting · Soulcraft: Book a free chat · Consulting
 Column Podcast: Spotify · Apple Podcasts · YouTube
-Column Elsewhere: Path Collective (pathcollective.com) · Instagram
+Column Path Collective: logo · "A community platform for heart-led events. Soft launch running." (replaced "The holistic wellness directory for Australia", audit 2026-12-10) · pathcollective.com · @pathcollective.official
 Column Contact: eduardo@soulcraft.me · Melbourne, Australia
 
 Legal: © 2026 Eduardo Rivas · soulcraft.me · Privacy (→ privacy.html, v2, #37)
