@@ -143,9 +143,11 @@ Button: Message me on Instagram (ig.me/m/eduardo.mexaus, opens a DM). No email h
 
 Eyebrow: Path Collective
 
-H2: I built Path Collective.
+H2: I co-founded Path Collective. (Ed, 2026-12-11; replaces "I built Path Collective.")
 
 P: A community platform where people discover and book trusted holistic wellness: events, retreats and facilitators, and the dance, movement, sober parties, art and music that bring people together. Facilitators are found for the depth of their work rather than the size of their following.
+
+P: It began in 2025 as Wellmate, which I started on my own and built myself. In 2026 it became Path Collective, and I joined as co-founder and Chief Product Officer. (Ed, 2026-12-11)
 
 P: What started three years ago as a dream became an obsession, and today it's a reality. Thank you to everyone who's been part of this from day one... your contribution means the world to me. (Ed, 2026-12-11)
 
