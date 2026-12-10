@@ -223,6 +223,14 @@ a:hover{color:var(--accent-hover)}
 @media (min-width:900px){.pod{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
 .player iframe{display:block;width:100%;border:0;border-radius:var(--r-lg);background:var(--night)}
 .player .yt{aspect-ratio:16/9;height:auto}
+.player .sp{height:352px}
+.player .ap{height:352px;background:transparent}
+.tabs{display:flex;gap:.25rem;width:max-content;max-width:100%;margin:0 0 .9rem;padding:.25rem;border-radius:999px;background:var(--tile)}
+.tab{appearance:none;border:0;background:none;font:inherit;font-size:.9375rem;color:var(--muted);padding:.45rem .95rem;border-radius:999px;cursor:pointer;white-space:nowrap}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--white);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:420px){.tab{padding:.45rem .7rem;font-size:.875rem}}
 .pod__listen{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:1.1rem 0 0;font-size:.9375rem;color:var(--muted)}
 .chip{display:inline-flex;align-items:center;min-height:36px;padding:.3rem 1rem;border:1px solid var(--hair);border-radius:999px;color:var(--ink);text-decoration:none;font-size:.9375rem}
 .chip:hover{background:var(--tile);color:var(--ink)}
@@ -247,7 +255,7 @@ a:hover{color:var(--accent-hover)}
 .join .field{max-width:30rem;margin-inline:auto;text-align:left}
 
 /* ---------- follow on Instagram ---------- */
-.follow{max-width:40rem;margin-inline:auto;text-align:center}
+.follow{max-width:50rem;margin-inline:auto;text-align:center}
 .follow .section-head{margin-bottom:1.75rem}
 .follow__card{display:flex;align-items:center;gap:1rem;max-width:26rem;margin-inline:auto;padding:1rem 1rem 1rem 1.1rem;border-radius:var(--r-md);background:var(--tile);color:var(--ink);text-decoration:none;text-align:left;transition:transform .25s var(--spring)}
 .follow__card:hover{transform:scale(1.015);color:var(--ink)}
@@ -255,7 +263,18 @@ a:hover{color:var(--accent-hover)}
 .follow__who{display:flex;flex-direction:column;flex:1;min-width:0;line-height:1.3}
 .follow__who span{font-size:.875rem;color:var(--muted)}
 .follow__btn{flex:none;gap:.4rem}
-.follow__also{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem;margin:1.1rem 0 0;font-size:.9375rem;color:var(--muted)}
+.follow__also{margin:2rem 0 .75rem;font-size:.9375rem;color:var(--muted)}
+.previews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;max-width:50rem;margin-inline:auto;text-align:left}
+.preview{display:flex;flex-direction:column;border-radius:var(--r-md);overflow:hidden;background:var(--tile);color:var(--ink);text-decoration:none;transition:transform .25s var(--spring)}
+.preview:hover{transform:scale(1.015);color:var(--ink)}
+.preview__img{width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;object-position:50% 30%;background:var(--photo)}
+.preview__img--portrait{object-position:50% 20%}
+.preview__body{display:flex;flex-direction:column;gap:.2rem;padding:.8rem .9rem .9rem;line-height:1.3}
+.preview__body strong{font-size:.9375rem}
+.preview__body span{font-size:.875rem;color:var(--muted)}
+.preview__body small{margin-top:.25rem;font-size:.8125rem;color:var(--muted)}
+@media (max-width:520px){.previews{grid-template-columns:1fr;max-width:26rem}.preview__img{aspect-ratio:16/9}}
+@media (prefers-reduced-motion:reduce){.preview{transition:none}}
 .follow__btn .ico{width:16px;height:16px}
 @media (max-width:420px){.follow__card{gap:.7rem;padding:.85rem}.follow__avatar{width:46px;height:46px}.follow__who strong{font-size:.95rem}.follow__btn{padding:.4rem .75rem}}
 @media (prefers-reduced-motion:reduce){.follow__card{transition:none}}
@@ -276,7 +295,7 @@ a:hover{color:var(--accent-hover)}
 .prose h2{font-size:1.5rem;letter-spacing:-.02em;margin:2.25rem 0 .5rem}
 
 /* ---------- footer ---------- */
-.site-footer{background:var(--tile);color:var(--muted);padding-block:3rem 2.5rem;font-size:.8125rem}
+.site-footer{border-top:1px solid var(--hair);background:var(--tile);color:var(--muted);padding-block:3rem 2.5rem;font-size:.8125rem}
 .site-footer a{color:var(--muted);text-decoration:none}
 .site-footer a:hover{color:var(--ink)}
 .footer__grid{display:grid;gap:2rem 1.5rem;grid-template-columns:repeat(2,minmax(0,1fr))}
