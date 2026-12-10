@@ -44,6 +44,7 @@ You leave the chat with (list):
 Form (left column), label then field:
 - Your name
 - Email
+- Phone (optional; Ed, 2026-12-10)
 - Business name
 - Website or Instagram
 - What kind of business is it? (select: A studio or centre · Retreats · Events or festivals · A clinic · A solo practice · Something else)

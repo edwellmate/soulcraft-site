@@ -128,7 +128,7 @@ async function notify(email, source) {
 }
 
 const CHAT_FIELDS = [
-  ['name', 'Name'], ['business', 'Business'], ['link', 'Website or Instagram'],
+  ['name', 'Name'], ['phone', 'Phone'], ['business', 'Business'], ['link', 'Website or Instagram'],
   ['kind', 'Kind of business'], ['pain', 'What eats their week'],
   ['tools', 'Tools they pay for'], ['hours', 'Five more hours would go to'],
 ];
