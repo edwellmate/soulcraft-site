@@ -88,26 +88,26 @@ The write-a-review link is never on the page: it goes privately to every client 
 
 Eyebrow: Tech solutions
 H2 (#38, moved from the hero 2026-12-10): **Less admin, more time holding the room.**
-Intro: I use software and AI to take care of the admin behind holistic centres, studios and event hosts: enquiries, bookings, follow-ups and social posting. Fixed prices, no jargon, nothing you don't need.
+Intro (Ed, 2026-12-11, help first): For holistic centres, studios and event hosts. I take the admin off your plate (enquiries, bookings, follow-ups and social posting) so more of your week goes to the people you serve. Fixed prices, no jargon, nothing you don't need.
 
-Card shape (design pass #50): the client's problem in their words first (italic quote), then the service name (kept for search), one short fix, then the gain line.
+Card shape (Ed, 2026-12-11; replaces the bento of design pass #50): four even cards in a 2 by 2 grid, all light. Order is what the visitor needs to decide "is this for me, does it help me": the problem in their words first (large), then the gain straight under it (green), then, under a hairline, the service name (small, kept for search) and the one-line how. Why: it is less about the solution than whether it helps them (Ed).
 
 1. Quote: "Enquiries come in on Instagram, email and WhatsApp, and some go cold." (catalogue B1, B2)
+   Gain: About 2 to 4 hours back a week, and no enquiry left waiting
    **Enquiries that don't go cold**
-   Everything lands in one inbox with a quick reply and a next step. An AI assistant answers the everyday questions (prices, parking, what to bring) from what you've approved, and passes anything unusual to you.
-   Gain: About 2 to 4 hours back a week
+   Everything lands in one inbox. An AI assistant answers the everyday questions (prices, parking, what to bring) from what you've approved, and passes anything unusual to you.
 2. Quote: "People book, then don't show up, or never come back." (Q2, B4)
+   Gain: Fewer empty spots, more people coming back
    **Fewer no-shows, more return visits**
-   Reminders, a card on file and your cancellation policy, switched on in the booking tool you already have. Then a thank-you and a next step after someone's first visit, sent for you.
-   Gain: Fewer empty spots
+   Reminders, a card on file and your cancellation policy, switched on in the booking tool you already have, plus a thank-you and a next step after someone's first visit.
 3. Quote: "Every meeting ends with an hour of notes, quotes and emails." (Q3, Q1)
-   **Less time on the paperwork**
-   Notes, quotes and follow-ups that draft themselves. Plus a look at what you pay for each month: what to cancel, and what you already own but don't use.
    Gain: About 2 to 3 hours back a week
+   **Less time on the paperwork**
+   Notes, quotes and follow-ups that draft themselves, and a look at what you pay for each month: what to cancel, and what you already own but don't use.
 4. Quote: "Something broke, and you don't know who to call."
+   Gain: One person who knows your setup
    **Someone to call**
    Message me and it gets done. A few hours a month, no tickets, no tech-speak. We agree the details once we've met.
-   Gain: One person who knows your setup
 
 After the four tiles and the tools and trust lines: button **Book a free chat** (to #quick-win).
 
