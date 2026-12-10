@@ -26,10 +26,10 @@ P2: You might know me from the interviews: I sit down with facilitators, studio 
 
 Portrait right (laptop), small above the text (phone).
 
-Three hats, three columns under the text, each card is a link to its section. Consulting is the dark card (it pays the bills):
-1. Kicker: Soulcraft · founder · Title: Tech and AI consulting · Text: 15 years in tech, consulting and product, at the service of this world. Less admin, fixed prices, and it starts with a free chat. · Link: See how I can help ↓ (#services)
-2. Kicker: Podcast · host · Title: Behind The Practice · Text: The podcast where facilitators are heard for the depth of their work. · Link: Listen ↓ (#podcast)
-3. Kicker: Community platform · co-founder · Title: Path Collective · Text: Dance, movement, sober parties, art and music. The soft launch is running. · Link: Tell me about it ↓ (#path)
+Three hats, three columns under the text (the old About list, same words), each card a link to its section. All three cards light; Soulcraft gets a thin teal top edge (Ed found the full green card too heavy, 2026-12-10):
+1. **Soulcraft**, *founder*. Where I put 15 years in tech, consulting and product at the service of this world. → What I help with ↓ (#services)
+2. **Behind The Practice**, *host*. The podcast where facilitators are heard for the depth of their work. → Listen ↓ (#podcast)
+3. **Path Collective**, *co-founder*. A community platform for dance, movement, sober parties, art and music. The soft launch is running. → About Path Collective ↓ (#path)
 
 Closing line: Different hats, different channels, different tools. *One purpose: to serve.* + Instagram pill @eduardo.mexaus
 
@@ -87,7 +87,7 @@ The write-a-review link is never on the page: it goes privately to every client 
 
 ## Consulting services (`#services`)
 
-Eyebrow: Consulting services
+Eyebrow: Tech solutions
 H2 (#38, moved from the hero 2026-12-10): **Less admin, more time holding the room.**
 Intro: I use software and AI to take care of the admin behind holistic centres, studios and event hosts: enquiries, bookings, follow-ups and social posting. Fixed prices, no jargon, nothing you don't need.
 
@@ -109,6 +109,8 @@ Card shape (design pass #50): the client's problem in their words first (italic 
    **Someone to call**
    Message me and it gets done. A few hours a month, no tickets, no tech-speak. We agree the details once we've met.
    Gain: One person who knows your setup
+
+After the four cards: button **Book a free chat ↓** (rose, to #quick-win).
 
 Tools line (#36, small and muted, under the cards) (confirmed by Ed 2026-12-10): I work with what you already have: Squarespace, Wix, WordPress, Stripe, Xero, Google Workspace, Microsoft 365, Canva, Notion, Zapier, Make, Mailchimp, Sender, Claude and ChatGPT.
 

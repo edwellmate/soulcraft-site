@@ -375,12 +375,12 @@ html{scroll-padding-top:72px}
 @media (min-width:760px){.doors{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .door{display:flex;flex-direction:column;gap:.35rem;padding:1.5rem;border-radius:var(--radius);background:var(--white);border:1px solid var(--hair);color:var(--ink);text-decoration:none;transition:transform var(--ease),box-shadow var(--ease)}
 .door:hover,.door:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(39,49,47,.10);color:var(--ink)}
-.door__kicker{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--euc-deep)}
 .door__title{font-family:var(--display);font-size:1.5rem;line-height:1.2}
 .door__text{color:var(--stone);flex:1}
 .door__go{margin-top:.75rem;font-weight:700;color:var(--euc-deep)}
-.door--main{background:var(--euc-deep);border-color:var(--euc-deep);color:var(--on-dark)}
-.door--main:hover,.door--main:focus-visible{color:var(--on-dark)}
-.door--main .door__kicker{color:var(--on-dark);opacity:1}
-.door--main .door__text{color:var(--on-dark)}
-.door--main .door__go{color:var(--on-dark)}
+.door--main{border-top:4px solid var(--euc-deep)}
+.door__role{font-family:var(--display);font-style:italic;color:var(--euc-deep);font-size:1.05rem;margin-top:-.35rem;margin-bottom:.35rem}
+.services__cta{margin:2rem 0 0}
+.section--night .btn--rose,.section--night .btn--rose:hover{color:var(--ink)}
+.door{border-top:4px solid transparent}
+.door.door--main{border-top-color:var(--euc-deep)}
