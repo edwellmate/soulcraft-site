@@ -1,27 +1,10 @@
-/* soulcraft.me, no dependencies. Ed fills the three constants. */
-var STRIPE_LINK   = "https://buy.stripe.com/8x28wO0I7bZg5i48ujbZe00";   // Stripe Payment Link, $159 AUD, success URL = BOOKING_URL
-var BOOKING_URL   = "https://bookings.cloud.microsoft/bookwithme/user/f4adebbd04204d74a595f0ab930befec@wellmate.me/meetingtype/SVRwCe7HMUGxuT6WGxi68g2?anonymous&ismsaljsauthenabled";   // Microsoft Bookings public page for the 60-min session
-var FORM_ENDPOINT = "https://opa4vcnq7gnw4dudy2lbhn6rf40tfdfr.lambda-url.ap-southeast-2.on.aws/";   // Lambda Function URL for the email form
+/* soulcraft.me, no dependencies. */
+var FORM_ENDPOINT = "https://opa4vcnq7gnw4dudy2lbhn6rf40tfdfr.lambda-url.ap-southeast-2.on.aws/";   // Lambda Function URL: newsletter signup and chat requests
 
 (function () {
   "use strict";
 
-  /* ---- booking: Stripe, then Bookings, then mailto (REQUIREMENTS §5) ---- */
   var MAILTO = "mailto:eduardo@soulcraft.me";
-  function bookingHref() {
-    if (STRIPE_LINK) return STRIPE_LINK;
-    if (BOOKING_URL) return BOOKING_URL;
-    return MAILTO + "?subject=" + encodeURIComponent("Quick-Win Session") +
-      "&body=" + encodeURIComponent("Hi Eduardo,\n\nI'd like to book a Quick-Win Session. Here's a little about how I run things:\n\n");
-  }
-  var bookers = document.querySelectorAll(".js-book");
-  for (var i = 0; i < bookers.length; i++) {
-    bookers[i].addEventListener("click", function () {
-      // Rewrite the href at click time so the browser does the navigation
-      // (no-JS fallback stays #quick-win).
-      this.setAttribute("href", bookingHref());
-    });
-  }
 
   /* ---- email form: #sc-signup (join); success goes to welcome.html (REQUIREMENTS §6) ---- */
   var MSG_OK = "You\u2019re in. Talk soon.";
@@ -95,6 +78,64 @@ var FORM_ENDPOINT = "https://opa4vcnq7gnw4dudy2lbhn6rf40tfdfr.lambda-url.ap-sout
     forms[f].addEventListener("submit", function (e) {
       e.preventDefault();
       handleSignup(this);
+    });
+  }
+
+  /* ---- chat request: #sc-chat; answers go to Ed by email, never to the newsletter (v2, 2026-12-10) ---- */
+  var chatForm = document.getElementById("sc-chat");
+  if (chatForm) {
+    chatForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var form = this;
+      var msg = document.getElementById("sc-chat-msg");
+      var button = form.querySelector("button[type=submit]");
+      var data = {};
+      var fields = form.querySelectorAll("input, select, textarea");
+      for (var n = 0; n < fields.length; n++) data[fields[n].name] = (fields[n].value || "").trim();
+      if (data.website) return;   // honeypot: bots fill it, people never see it
+      var required = form.querySelectorAll("[required]");
+      for (var q = 0; q < required.length; q++) {
+        if (!required[q].value.trim()) {
+          setMsg(msg, "Please fill in \u201c" + form.querySelector("label[for=" + required[q].id + "]").textContent + "\u201d.");
+          required[q].focus();
+          return;
+        }
+      }
+      if (!EMAIL_RE.test(data.email)) {
+        setMsg(msg, "Please enter a valid email address.");
+        form.querySelector("#chat-email").focus();
+        return;
+      }
+      delete data.website;
+      if (!FORM_ENDPOINT) {
+        window.location.href = MAILTO + "?subject=" + encodeURIComponent("Free 30-minute chat") +
+          "&body=" + encodeURIComponent(Object.keys(data).map(function (key) { return key + ": " + data[key]; }).join("\n"));
+        return;
+      }
+      data.source = "chat-request";
+      button.disabled = true;
+      setMsg(msg, "");
+      fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
+      }).then(function (r) {
+        return r.json().then(function (d) { return { ok: r.ok, data: d }; });
+      }).then(function (res) {
+        if (res.ok && res.data && res.data.ok) {
+          form.reset();
+          form.hidden = true;
+          setMsg(msg, "Thank you. I\u2019ll read this properly and reply within one working day with a time.");
+          msg.setAttribute("tabindex", "-1");
+          msg.focus();
+        } else {
+          setMsg(msg, MSG_ERR, true);
+        }
+      }).catch(function () {
+        setMsg(msg, MSG_ERR, true);
+      }).then(function () {
+        button.disabled = false;
+      });
     });
   }
 

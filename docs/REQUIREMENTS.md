@@ -49,6 +49,9 @@ v1.1 (2026-10-03) removed The stance, Work (two stories) and How it works as sta
 
 ## 5. Booking flow (Quick-Win Session)
 
+> **Superseded by v2 (Ed, 2026-12-10):** no Stripe link, no booking URL, no price on the site. The `#quick-win` section is a free 30-minute chat request form that posts to `FORM_ENDPOINT` with `source: "chat-request"`; the Lambda emails Ed the answers by SNS and he replies with his TidyCal link. See `docs/CONTENT.md`.
+
+
 `main.js` starts with three constants, empty by default; Ed fills them the morning after:
 
 ```js
