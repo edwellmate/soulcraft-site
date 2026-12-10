@@ -1,9 +1,6 @@
-# soulcraft.me, Content (v2 DRAFT, 2026-12-10, waiting on Ed's approval)
+# soulcraft.me, Content (v2, final copy, approved by Ed 2026-12-10)
 
-> v2 follows the strategy of 8 and 9 Dec 2026: business clients who can pay (centres, studios, retreat
-> hosts, event and festival organisers, clinics), no price on the page, a free 30-minute chat behind a
-> short form, reviews hidden until there are three. Lines marked **[ED PICK]** have options. Once Ed
-> approves, this banner goes and the HTML follows this file.
+> v2 follows the strategy of 8 and 9 Dec 2026: business clients who can pay, no price on the page, a free 30-minute chat behind a short form, reviews hidden until there are three.
 
 Every visible sentence on the site comes from here. Do not add claims, prices, client names or features. Minor punctuation fixes for layout are fine; new sentences are not, park them as a question instead.
 
@@ -19,10 +16,7 @@ About · Consulting · Podcast · Path Collective (no button in the header)
 
 Eyebrow: Soulcraft · Tech and AI for conscious businesses
 
-H1 **[ED PICK]** (#38):
-1. **Less admin, more time holding the room.** (recommended: the reader's own words, names the trade)
-2. **Get your week back from the admin.**
-3. **Your tools should be doing more of the work than you are.**
+H1 (#38, Ed 2026-12-10): **Less admin, more time holding the room.**
 
 Sub: I'm the tech guy for conscious businesses. I use software and AI to take care of the admin, things like enquiries, bookings, follow-ups and social posting, so holistic centres, studios and event hosts get their time back to focus on what they love.
 
@@ -115,7 +109,7 @@ Notes, quotes and follow-up emails that write themselves after a meeting. And a 
 **Someone to call**
 When something breaks, or you want a small change, you message me and it gets done. A few hours a month, no tickets, no tech-speak. We agree the details once we've met.
 
-Tools line (#36, small and muted, under the cards) **[ED PICK: confirm only tools you've genuinely worked in]**: I work with what you already have: Squarespace, Wix, WordPress, Stripe, Xero, Google Workspace, Microsoft 365, Canva, Notion, Zapier, Make, Mailchimp, Sender, Claude and ChatGPT.
+Tools line (#36, small and muted, under the cards) (confirmed by Ed 2026-12-10): I work with what you already have: Squarespace, Wix, WordPress, Stripe, Xero, Google Workspace, Microsoft 365, Canva, Notion, Zapier, Make, Mailchimp, Sender, Claude and ChatGPT.
 
 Data line (one sentence under the tools line): Your accounts stay in your name, client health details never go into AI, and you approve anything before it goes live.
 
@@ -200,9 +194,9 @@ Legal: © 2026 Eduardo Rivas · soulcraft.me · Privacy (→ privacy.html, v2, #
 
 ## Meta
 
-Title: Soulcraft · [the chosen H1]
+Title: Soulcraft · Less admin, more time holding the room
 Description: Soulcraft is Eduardo Rivas's tech and AI practice for conscious businesses: holistic centres, studios, retreat and event hosts. Less admin, fixed prices. Start with a free 30-minute chat.
-OG image text: soulcraft, [the chosen H1] (the OG image is regenerated once the H1 is picked).
+OG image text: soulcraft, Less admin, more time holding the room (the OG image is regenerated once the H1 is picked).
 JSON-LD: no Offer price. sameAs adds the Google Business Profile URL (Ed sends it).
 
 
